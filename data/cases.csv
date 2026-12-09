@@ -1,0 +1,1661 @@
+case_id,segment,channel,team,route,received_hour,sla_hours
+KYC-00001,Corporate,Digital,Business desk,Enhanced review,1767,168
+KYC-00002,Small business,Branch,SME desk,Standard review,1326,96
+KYC-00003,Corporate,Digital,Business desk,Enhanced review,913,168
+KYC-00004,Small business,Branch,SME desk,Enhanced review,279,168
+KYC-00005,Individual,Branch,Retail desk,Standard review,1302,96
+KYC-00006,Individual,Relationship manager,Retail desk,Standard review,493,96
+KYC-00007,Small business,Digital,SME desk,Standard review,1678,96
+KYC-00008,Corporate,Digital,Business desk,Enhanced review,1658,168
+KYC-00009,Small business,Digital,SME desk,Enhanced review,614,168
+KYC-00010,Individual,Relationship manager,Retail desk,Standard review,839,96
+KYC-00011,Corporate,Relationship manager,Business desk,Standard review,437,96
+KYC-00012,Individual,Branch,Retail desk,Standard review,62,96
+KYC-00013,Individual,Branch,Retail desk,Standard review,1031,96
+KYC-00014,Small business,Relationship manager,SME desk,Standard review,2115,96
+KYC-00015,Individual,Branch,Retail desk,Standard review,426,96
+KYC-00016,Small business,Digital,SME desk,Standard review,37,96
+KYC-00017,Corporate,Relationship manager,Business desk,Standard review,109,96
+KYC-00018,Small business,Branch,SME desk,Enhanced review,1149,168
+KYC-00019,Small business,Digital,SME desk,Enhanced review,698,168
+KYC-00020,Small business,Branch,SME desk,Standard review,1463,96
+KYC-00021,Individual,Branch,Retail desk,Standard review,1148,96
+KYC-00022,Individual,Branch,Retail desk,Standard review,1465,96
+KYC-00023,Small business,Branch,SME desk,Enhanced review,328,168
+KYC-00024,Corporate,Relationship manager,Business desk,Enhanced review,2076,168
+KYC-00025,Individual,Relationship manager,Retail desk,Standard review,1886,96
+KYC-00026,Small business,Digital,SME desk,Standard review,254,96
+KYC-00027,Individual,Digital,Retail desk,Standard review,1400,96
+KYC-00028,Individual,Relationship manager,Retail desk,Standard review,792,96
+KYC-00029,Individual,Digital,Retail desk,Standard review,2098,96
+KYC-00030,Individual,Branch,Retail desk,Standard review,750,96
+KYC-00031,Individual,Relationship manager,Retail desk,Standard review,1777,96
+KYC-00032,Small business,Relationship manager,SME desk,Standard review,970,96
+KYC-00033,Small business,Relationship manager,SME desk,Standard review,1178,96
+KYC-00034,Individual,Relationship manager,Retail desk,Standard review,869,96
+KYC-00035,Small business,Digital,SME desk,Standard review,695,96
+KYC-00036,Corporate,Branch,Business desk,Enhanced review,930,168
+KYC-00037,Small business,Digital,SME desk,Standard review,1283,96
+KYC-00038,Individual,Digital,Retail desk,Standard review,2092,96
+KYC-00039,Small business,Digital,SME desk,Standard review,1211,96
+KYC-00040,Corporate,Relationship manager,Business desk,Enhanced review,1708,168
+KYC-00041,Individual,Digital,Retail desk,Enhanced review,238,168
+KYC-00042,Individual,Branch,Retail desk,Standard review,1557,96
+KYC-00043,Individual,Relationship manager,Retail desk,Standard review,92,96
+KYC-00044,Corporate,Relationship manager,Business desk,Standard review,1001,96
+KYC-00045,Individual,Relationship manager,Retail desk,Standard review,1795,96
+KYC-00046,Individual,Relationship manager,Retail desk,Standard review,687,96
+KYC-00047,Corporate,Relationship manager,Business desk,Standard review,637,96
+KYC-00048,Individual,Relationship manager,Retail desk,Standard review,279,96
+KYC-00049,Individual,Branch,Retail desk,Standard review,251,96
+KYC-00050,Individual,Relationship manager,Retail desk,Standard review,1375,96
+KYC-00051,Individual,Digital,Retail desk,Standard review,859,96
+KYC-00052,Individual,Digital,Retail desk,Standard review,1620,96
+KYC-00053,Individual,Relationship manager,Retail desk,Standard review,2072,96
+KYC-00054,Small business,Digital,SME desk,Enhanced review,2039,168
+KYC-00055,Individual,Digital,Retail desk,Standard review,1229,96
+KYC-00056,Corporate,Relationship manager,Business desk,Enhanced review,1591,168
+KYC-00057,Individual,Relationship manager,Retail desk,Standard review,511,96
+KYC-00058,Individual,Digital,Retail desk,Standard review,975,96
+KYC-00059,Corporate,Digital,Business desk,Enhanced review,1926,168
+KYC-00060,Individual,Relationship manager,Retail desk,Standard review,307,96
+KYC-00061,Individual,Branch,Retail desk,Standard review,1242,96
+KYC-00062,Individual,Branch,Retail desk,Standard review,828,96
+KYC-00063,Small business,Branch,SME desk,Standard review,502,96
+KYC-00064,Corporate,Relationship manager,Business desk,Enhanced review,1975,168
+KYC-00065,Small business,Digital,SME desk,Standard review,1910,96
+KYC-00066,Small business,Digital,SME desk,Enhanced review,620,168
+KYC-00067,Individual,Digital,Retail desk,Enhanced review,1806,168
+KYC-00068,Small business,Digital,SME desk,Standard review,14,96
+KYC-00069,Corporate,Relationship manager,Business desk,Standard review,165,96
+KYC-00070,Individual,Branch,Retail desk,Enhanced review,894,168
+KYC-00071,Small business,Digital,SME desk,Standard review,949,96
+KYC-00072,Individual,Digital,Retail desk,Standard review,1870,96
+KYC-00073,Corporate,Digital,Business desk,Standard review,1513,96
+KYC-00074,Corporate,Relationship manager,Business desk,Enhanced review,1829,168
+KYC-00075,Small business,Digital,SME desk,Standard review,268,96
+KYC-00076,Individual,Digital,Retail desk,Standard review,1113,96
+KYC-00077,Individual,Branch,Retail desk,Standard review,325,96
+KYC-00078,Small business,Digital,SME desk,Standard review,775,96
+KYC-00079,Small business,Digital,SME desk,Standard review,1457,96
+KYC-00080,Individual,Digital,Retail desk,Standard review,1269,96
+KYC-00081,Small business,Digital,SME desk,Enhanced review,2063,168
+KYC-00082,Small business,Relationship manager,SME desk,Enhanced review,1351,168
+KYC-00083,Small business,Branch,SME desk,Standard review,166,96
+KYC-00084,Corporate,Digital,Business desk,Standard review,1796,96
+KYC-00085,Individual,Relationship manager,Retail desk,Standard review,983,96
+KYC-00086,Individual,Digital,Retail desk,Standard review,1521,96
+KYC-00087,Corporate,Relationship manager,Business desk,Enhanced review,1062,168
+KYC-00088,Individual,Relationship manager,Retail desk,Standard review,441,96
+KYC-00089,Individual,Relationship manager,Retail desk,Standard review,37,96
+KYC-00090,Small business,Branch,SME desk,Enhanced review,864,168
+KYC-00091,Small business,Digital,SME desk,Standard review,850,96
+KYC-00092,Small business,Branch,SME desk,Standard review,1636,96
+KYC-00093,Individual,Digital,Retail desk,Standard review,1190,96
+KYC-00094,Corporate,Branch,Business desk,Enhanced review,965,168
+KYC-00095,Small business,Digital,SME desk,Enhanced review,1247,168
+KYC-00096,Small business,Branch,SME desk,Standard review,197,96
+KYC-00097,Corporate,Relationship manager,Business desk,Enhanced review,946,168
+KYC-00098,Individual,Digital,Retail desk,Enhanced review,564,168
+KYC-00099,Individual,Digital,Retail desk,Standard review,1028,96
+KYC-00100,Individual,Relationship manager,Retail desk,Standard review,197,96
+KYC-00101,Small business,Branch,SME desk,Standard review,1709,96
+KYC-00102,Individual,Digital,Retail desk,Standard review,586,96
+KYC-00103,Individual,Digital,Retail desk,Standard review,889,96
+KYC-00104,Individual,Digital,Retail desk,Standard review,432,96
+KYC-00105,Small business,Digital,SME desk,Enhanced review,1807,168
+KYC-00106,Individual,Relationship manager,Retail desk,Standard review,6,96
+KYC-00107,Small business,Digital,SME desk,Standard review,1692,96
+KYC-00108,Small business,Digital,SME desk,Standard review,1278,96
+KYC-00109,Corporate,Branch,Business desk,Enhanced review,1380,168
+KYC-00110,Individual,Branch,Retail desk,Standard review,607,96
+KYC-00111,Small business,Branch,SME desk,Standard review,1820,96
+KYC-00112,Individual,Digital,Retail desk,Standard review,1291,96
+KYC-00113,Small business,Relationship manager,SME desk,Standard review,901,96
+KYC-00114,Small business,Digital,SME desk,Standard review,162,96
+KYC-00115,Individual,Branch,Retail desk,Standard review,548,96
+KYC-00116,Corporate,Relationship manager,Business desk,Standard review,1067,96
+KYC-00117,Small business,Relationship manager,SME desk,Standard review,316,96
+KYC-00118,Individual,Branch,Retail desk,Standard review,913,96
+KYC-00119,Small business,Digital,SME desk,Standard review,430,96
+KYC-00120,Corporate,Relationship manager,Business desk,Standard review,928,96
+KYC-00121,Individual,Branch,Retail desk,Standard review,201,96
+KYC-00122,Individual,Digital,Retail desk,Enhanced review,929,168
+KYC-00123,Individual,Relationship manager,Retail desk,Standard review,1214,96
+KYC-00124,Individual,Relationship manager,Retail desk,Standard review,2049,96
+KYC-00125,Individual,Relationship manager,Retail desk,Standard review,1844,96
+KYC-00126,Individual,Digital,Retail desk,Standard review,21,96
+KYC-00127,Corporate,Relationship manager,Business desk,Enhanced review,393,168
+KYC-00128,Individual,Branch,Retail desk,Standard review,4,96
+KYC-00129,Small business,Branch,SME desk,Standard review,1038,96
+KYC-00130,Corporate,Relationship manager,Business desk,Standard review,1874,96
+KYC-00131,Individual,Digital,Retail desk,Standard review,1720,96
+KYC-00132,Individual,Digital,Retail desk,Standard review,1120,96
+KYC-00133,Corporate,Branch,Business desk,Enhanced review,1186,168
+KYC-00134,Individual,Relationship manager,Retail desk,Standard review,428,96
+KYC-00135,Individual,Digital,Retail desk,Standard review,45,96
+KYC-00136,Individual,Digital,Retail desk,Standard review,815,96
+KYC-00137,Corporate,Relationship manager,Business desk,Standard review,830,96
+KYC-00138,Small business,Digital,SME desk,Enhanced review,550,168
+KYC-00139,Corporate,Relationship manager,Business desk,Standard review,254,96
+KYC-00140,Individual,Digital,Retail desk,Standard review,590,96
+KYC-00141,Small business,Digital,SME desk,Standard review,2026,96
+KYC-00142,Individual,Digital,Retail desk,Standard review,1109,96
+KYC-00143,Small business,Digital,SME desk,Standard review,933,96
+KYC-00144,Individual,Digital,Retail desk,Enhanced review,1038,168
+KYC-00145,Individual,Digital,Retail desk,Standard review,25,96
+KYC-00146,Corporate,Relationship manager,Business desk,Standard review,483,96
+KYC-00147,Individual,Digital,Retail desk,Standard review,1071,96
+KYC-00148,Corporate,Branch,Business desk,Enhanced review,698,168
+KYC-00149,Small business,Digital,SME desk,Standard review,1091,96
+KYC-00150,Small business,Digital,SME desk,Enhanced review,234,168
+KYC-00151,Individual,Digital,Retail desk,Standard review,139,96
+KYC-00152,Small business,Digital,SME desk,Standard review,1116,96
+KYC-00153,Small business,Branch,SME desk,Standard review,2049,96
+KYC-00154,Small business,Digital,SME desk,Standard review,195,96
+KYC-00155,Small business,Digital,SME desk,Standard review,1887,96
+KYC-00156,Corporate,Branch,Business desk,Enhanced review,337,168
+KYC-00157,Individual,Branch,Retail desk,Standard review,933,96
+KYC-00158,Small business,Branch,SME desk,Enhanced review,20,168
+KYC-00159,Individual,Relationship manager,Retail desk,Standard review,1770,96
+KYC-00160,Small business,Branch,SME desk,Standard review,439,96
+KYC-00161,Individual,Relationship manager,Retail desk,Standard review,666,96
+KYC-00162,Individual,Branch,Retail desk,Standard review,1655,96
+KYC-00163,Individual,Branch,Retail desk,Standard review,906,96
+KYC-00164,Individual,Branch,Retail desk,Standard review,1985,96
+KYC-00165,Corporate,Relationship manager,Business desk,Standard review,1293,96
+KYC-00166,Corporate,Relationship manager,Business desk,Standard review,878,96
+KYC-00167,Corporate,Relationship manager,Business desk,Standard review,2103,96
+KYC-00168,Small business,Branch,SME desk,Standard review,1511,96
+KYC-00169,Individual,Branch,Retail desk,Standard review,1614,96
+KYC-00170,Individual,Branch,Retail desk,Enhanced review,82,168
+KYC-00171,Small business,Digital,SME desk,Standard review,512,96
+KYC-00172,Small business,Relationship manager,SME desk,Standard review,1079,96
+KYC-00173,Individual,Digital,Retail desk,Standard review,112,96
+KYC-00174,Individual,Branch,Retail desk,Standard review,38,96
+KYC-00175,Individual,Relationship manager,Retail desk,Standard review,832,96
+KYC-00176,Individual,Branch,Retail desk,Standard review,122,96
+KYC-00177,Corporate,Branch,Business desk,Enhanced review,1165,168
+KYC-00178,Individual,Relationship manager,Retail desk,Standard review,1268,96
+KYC-00179,Individual,Branch,Retail desk,Standard review,1225,96
+KYC-00180,Small business,Branch,SME desk,Enhanced review,1685,168
+KYC-00181,Individual,Digital,Retail desk,Standard review,1238,96
+KYC-00182,Individual,Digital,Retail desk,Standard review,677,96
+KYC-00183,Small business,Digital,SME desk,Standard review,81,96
+KYC-00184,Individual,Branch,Retail desk,Standard review,1240,96
+KYC-00185,Small business,Digital,SME desk,Standard review,350,96
+KYC-00186,Corporate,Relationship manager,Business desk,Standard review,1943,96
+KYC-00187,Small business,Branch,SME desk,Enhanced review,1259,168
+KYC-00188,Individual,Branch,Retail desk,Standard review,107,96
+KYC-00189,Individual,Relationship manager,Retail desk,Standard review,1639,96
+KYC-00190,Corporate,Relationship manager,Business desk,Enhanced review,1173,168
+KYC-00191,Small business,Digital,SME desk,Standard review,1151,96
+KYC-00192,Corporate,Relationship manager,Business desk,Standard review,1595,96
+KYC-00193,Corporate,Branch,Business desk,Enhanced review,523,168
+KYC-00194,Individual,Digital,Retail desk,Standard review,2131,96
+KYC-00195,Individual,Digital,Retail desk,Standard review,2074,96
+KYC-00196,Individual,Relationship manager,Retail desk,Standard review,635,96
+KYC-00197,Individual,Digital,Retail desk,Enhanced review,791,168
+KYC-00198,Corporate,Digital,Business desk,Standard review,1515,96
+KYC-00199,Small business,Digital,SME desk,Standard review,1124,96
+KYC-00200,Small business,Digital,SME desk,Enhanced review,1687,168
+KYC-00201,Small business,Branch,SME desk,Standard review,1391,96
+KYC-00202,Individual,Relationship manager,Retail desk,Standard review,714,96
+KYC-00203,Individual,Branch,Retail desk,Standard review,1043,96
+KYC-00204,Individual,Digital,Retail desk,Standard review,2137,96
+KYC-00205,Individual,Branch,Retail desk,Standard review,527,96
+KYC-00206,Small business,Digital,SME desk,Standard review,1375,96
+KYC-00207,Individual,Digital,Retail desk,Standard review,726,96
+KYC-00208,Small business,Digital,SME desk,Enhanced review,502,168
+KYC-00209,Small business,Digital,SME desk,Standard review,223,96
+KYC-00210,Individual,Branch,Retail desk,Standard review,2060,96
+KYC-00211,Small business,Digital,SME desk,Standard review,1700,96
+KYC-00212,Small business,Branch,SME desk,Standard review,868,96
+KYC-00213,Individual,Branch,Retail desk,Standard review,2097,96
+KYC-00214,Individual,Relationship manager,Retail desk,Standard review,590,96
+KYC-00215,Individual,Digital,Retail desk,Standard review,758,96
+KYC-00216,Small business,Digital,SME desk,Standard review,811,96
+KYC-00217,Individual,Digital,Retail desk,Standard review,1252,96
+KYC-00218,Individual,Relationship manager,Retail desk,Standard review,76,96
+KYC-00219,Small business,Digital,SME desk,Standard review,1498,96
+KYC-00220,Small business,Branch,SME desk,Enhanced review,485,168
+KYC-00221,Individual,Digital,Retail desk,Standard review,2063,96
+KYC-00222,Small business,Branch,SME desk,Enhanced review,941,168
+KYC-00223,Individual,Digital,Retail desk,Standard review,1050,96
+KYC-00224,Individual,Branch,Retail desk,Standard review,577,96
+KYC-00225,Individual,Digital,Retail desk,Standard review,1409,96
+KYC-00226,Small business,Digital,SME desk,Standard review,310,96
+KYC-00227,Individual,Branch,Retail desk,Standard review,1799,96
+KYC-00228,Small business,Digital,SME desk,Standard review,1051,96
+KYC-00229,Small business,Digital,SME desk,Standard review,467,96
+KYC-00230,Small business,Branch,SME desk,Enhanced review,1370,168
+KYC-00231,Small business,Branch,SME desk,Standard review,327,96
+KYC-00232,Small business,Digital,SME desk,Standard review,801,96
+KYC-00233,Individual,Branch,Retail desk,Standard review,1709,96
+KYC-00234,Individual,Branch,Retail desk,Standard review,1069,96
+KYC-00235,Individual,Digital,Retail desk,Standard review,1195,96
+KYC-00236,Individual,Branch,Retail desk,Enhanced review,1858,168
+KYC-00237,Small business,Digital,SME desk,Standard review,233,96
+KYC-00238,Corporate,Branch,Business desk,Standard review,1885,96
+KYC-00239,Individual,Relationship manager,Retail desk,Standard review,1862,96
+KYC-00240,Individual,Digital,Retail desk,Standard review,1284,96
+KYC-00241,Small business,Relationship manager,SME desk,Standard review,896,96
+KYC-00242,Individual,Digital,Retail desk,Standard review,174,96
+KYC-00243,Individual,Digital,Retail desk,Standard review,2134,96
+KYC-00244,Small business,Branch,SME desk,Standard review,716,96
+KYC-00245,Corporate,Relationship manager,Business desk,Standard review,488,96
+KYC-00246,Individual,Relationship manager,Retail desk,Standard review,1664,96
+KYC-00247,Individual,Digital,Retail desk,Standard review,783,96
+KYC-00248,Small business,Digital,SME desk,Enhanced review,1135,168
+KYC-00249,Individual,Digital,Retail desk,Standard review,1889,96
+KYC-00250,Individual,Digital,Retail desk,Standard review,1191,96
+KYC-00251,Individual,Branch,Retail desk,Standard review,615,96
+KYC-00252,Corporate,Relationship manager,Business desk,Standard review,1560,96
+KYC-00253,Individual,Digital,Retail desk,Standard review,26,96
+KYC-00254,Small business,Digital,SME desk,Enhanced review,1416,168
+KYC-00255,Individual,Digital,Retail desk,Standard review,1624,96
+KYC-00256,Small business,Digital,SME desk,Enhanced review,2039,168
+KYC-00257,Individual,Digital,Retail desk,Standard review,180,96
+KYC-00258,Small business,Digital,SME desk,Enhanced review,1307,168
+KYC-00259,Corporate,Relationship manager,Business desk,Standard review,1599,96
+KYC-00260,Corporate,Relationship manager,Business desk,Enhanced review,2099,168
+KYC-00261,Corporate,Relationship manager,Business desk,Enhanced review,703,168
+KYC-00262,Individual,Relationship manager,Retail desk,Standard review,94,96
+KYC-00263,Small business,Digital,SME desk,Standard review,1152,96
+KYC-00264,Small business,Branch,SME desk,Standard review,2151,96
+KYC-00265,Small business,Relationship manager,SME desk,Standard review,2099,96
+KYC-00266,Individual,Relationship manager,Retail desk,Standard review,21,96
+KYC-00267,Individual,Digital,Retail desk,Standard review,1519,96
+KYC-00268,Individual,Branch,Retail desk,Standard review,361,96
+KYC-00269,Individual,Digital,Retail desk,Standard review,1990,96
+KYC-00270,Individual,Branch,Retail desk,Enhanced review,834,168
+KYC-00271,Small business,Branch,SME desk,Standard review,7,96
+KYC-00272,Small business,Relationship manager,SME desk,Standard review,1482,96
+KYC-00273,Corporate,Relationship manager,Business desk,Enhanced review,761,168
+KYC-00274,Individual,Digital,Retail desk,Standard review,1520,96
+KYC-00275,Corporate,Relationship manager,Business desk,Enhanced review,550,168
+KYC-00276,Small business,Branch,SME desk,Standard review,588,96
+KYC-00277,Corporate,Branch,Business desk,Standard review,2147,96
+KYC-00278,Individual,Relationship manager,Retail desk,Standard review,1276,96
+KYC-00279,Small business,Digital,SME desk,Enhanced review,1976,168
+KYC-00280,Small business,Digital,SME desk,Standard review,1683,96
+KYC-00281,Individual,Digital,Retail desk,Standard review,1195,96
+KYC-00282,Small business,Digital,SME desk,Standard review,1670,96
+KYC-00283,Small business,Digital,SME desk,Standard review,1487,96
+KYC-00284,Individual,Digital,Retail desk,Standard review,1971,96
+KYC-00285,Corporate,Relationship manager,Business desk,Standard review,551,96
+KYC-00286,Corporate,Relationship manager,Business desk,Standard review,1385,96
+KYC-00287,Individual,Branch,Retail desk,Standard review,1159,96
+KYC-00288,Small business,Digital,SME desk,Standard review,326,96
+KYC-00289,Individual,Digital,Retail desk,Standard review,362,96
+KYC-00290,Individual,Digital,Retail desk,Standard review,483,96
+KYC-00291,Individual,Relationship manager,Retail desk,Standard review,1951,96
+KYC-00292,Individual,Digital,Retail desk,Standard review,705,96
+KYC-00293,Corporate,Relationship manager,Business desk,Standard review,584,96
+KYC-00294,Individual,Digital,Retail desk,Standard review,1315,96
+KYC-00295,Small business,Relationship manager,SME desk,Standard review,981,96
+KYC-00296,Corporate,Relationship manager,Business desk,Standard review,1633,96
+KYC-00297,Individual,Relationship manager,Retail desk,Standard review,953,96
+KYC-00298,Individual,Digital,Retail desk,Enhanced review,280,168
+KYC-00299,Individual,Digital,Retail desk,Standard review,518,96
+KYC-00300,Small business,Digital,SME desk,Standard review,1806,96
+KYC-00301,Corporate,Relationship manager,Business desk,Enhanced review,1014,168
+KYC-00302,Small business,Relationship manager,SME desk,Enhanced review,605,168
+KYC-00303,Small business,Digital,SME desk,Enhanced review,404,168
+KYC-00304,Individual,Branch,Retail desk,Standard review,946,96
+KYC-00305,Small business,Digital,SME desk,Enhanced review,1483,168
+KYC-00306,Individual,Digital,Retail desk,Standard review,1764,96
+KYC-00307,Small business,Digital,SME desk,Standard review,1965,96
+KYC-00308,Individual,Digital,Retail desk,Enhanced review,327,168
+KYC-00309,Individual,Branch,Retail desk,Standard review,2093,96
+KYC-00310,Small business,Digital,SME desk,Standard review,1173,96
+KYC-00311,Corporate,Relationship manager,Business desk,Standard review,189,96
+KYC-00312,Corporate,Relationship manager,Business desk,Enhanced review,53,168
+KYC-00313,Corporate,Relationship manager,Business desk,Standard review,635,96
+KYC-00314,Individual,Digital,Retail desk,Standard review,1454,96
+KYC-00315,Corporate,Relationship manager,Business desk,Enhanced review,1867,168
+KYC-00316,Individual,Relationship manager,Retail desk,Standard review,338,96
+KYC-00317,Corporate,Relationship manager,Business desk,Standard review,118,96
+KYC-00318,Small business,Branch,SME desk,Standard review,1046,96
+KYC-00319,Individual,Branch,Retail desk,Standard review,1734,96
+KYC-00320,Corporate,Branch,Business desk,Enhanced review,1629,168
+KYC-00321,Individual,Branch,Retail desk,Standard review,953,96
+KYC-00322,Individual,Branch,Retail desk,Standard review,1781,96
+KYC-00323,Individual,Digital,Retail desk,Standard review,1523,96
+KYC-00324,Individual,Branch,Retail desk,Standard review,1188,96
+KYC-00325,Small business,Digital,SME desk,Standard review,1291,96
+KYC-00326,Small business,Digital,SME desk,Enhanced review,781,168
+KYC-00327,Individual,Relationship manager,Retail desk,Standard review,693,96
+KYC-00328,Corporate,Relationship manager,Business desk,Standard review,1992,96
+KYC-00329,Small business,Branch,SME desk,Standard review,40,96
+KYC-00330,Small business,Digital,SME desk,Standard review,313,96
+KYC-00331,Small business,Digital,SME desk,Standard review,1651,96
+KYC-00332,Individual,Digital,Retail desk,Standard review,40,96
+KYC-00333,Individual,Digital,Retail desk,Standard review,422,96
+KYC-00334,Corporate,Relationship manager,Business desk,Standard review,1070,96
+KYC-00335,Small business,Relationship manager,SME desk,Enhanced review,1375,168
+KYC-00336,Individual,Digital,Retail desk,Standard review,1750,96
+KYC-00337,Small business,Branch,SME desk,Standard review,1158,96
+KYC-00338,Individual,Branch,Retail desk,Standard review,261,96
+KYC-00339,Individual,Branch,Retail desk,Standard review,732,96
+KYC-00340,Small business,Digital,SME desk,Standard review,1723,96
+KYC-00341,Small business,Digital,SME desk,Standard review,96,96
+KYC-00342,Small business,Digital,SME desk,Enhanced review,987,168
+KYC-00343,Individual,Branch,Retail desk,Standard review,1266,96
+KYC-00344,Individual,Digital,Retail desk,Standard review,465,96
+KYC-00345,Individual,Branch,Retail desk,Standard review,259,96
+KYC-00346,Small business,Digital,SME desk,Standard review,160,96
+KYC-00347,Small business,Branch,SME desk,Standard review,1744,96
+KYC-00348,Individual,Digital,Retail desk,Standard review,1771,96
+KYC-00349,Individual,Digital,Retail desk,Standard review,1168,96
+KYC-00350,Corporate,Digital,Business desk,Standard review,1913,96
+KYC-00351,Individual,Digital,Retail desk,Enhanced review,1205,168
+KYC-00352,Individual,Relationship manager,Retail desk,Standard review,323,96
+KYC-00353,Individual,Relationship manager,Retail desk,Standard review,1090,96
+KYC-00354,Corporate,Relationship manager,Business desk,Enhanced review,933,168
+KYC-00355,Corporate,Relationship manager,Business desk,Standard review,1894,96
+KYC-00356,Individual,Branch,Retail desk,Standard review,2088,96
+KYC-00357,Small business,Digital,SME desk,Standard review,535,96
+KYC-00358,Individual,Digital,Retail desk,Standard review,756,96
+KYC-00359,Individual,Digital,Retail desk,Standard review,974,96
+KYC-00360,Corporate,Relationship manager,Business desk,Standard review,1580,96
+KYC-00361,Corporate,Relationship manager,Business desk,Standard review,2054,96
+KYC-00362,Individual,Branch,Retail desk,Standard review,1161,96
+KYC-00363,Corporate,Relationship manager,Business desk,Enhanced review,145,168
+KYC-00364,Individual,Branch,Retail desk,Standard review,622,96
+KYC-00365,Individual,Branch,Retail desk,Standard review,561,96
+KYC-00366,Corporate,Relationship manager,Business desk,Enhanced review,535,168
+KYC-00367,Individual,Relationship manager,Retail desk,Standard review,2064,96
+KYC-00368,Individual,Digital,Retail desk,Standard review,825,96
+KYC-00369,Individual,Branch,Retail desk,Standard review,1810,96
+KYC-00370,Corporate,Relationship manager,Business desk,Standard review,1740,96
+KYC-00371,Individual,Digital,Retail desk,Standard review,1937,96
+KYC-00372,Corporate,Branch,Business desk,Standard review,1087,96
+KYC-00373,Small business,Digital,SME desk,Standard review,288,96
+KYC-00374,Individual,Digital,Retail desk,Standard review,630,96
+KYC-00375,Individual,Relationship manager,Retail desk,Standard review,50,96
+KYC-00376,Small business,Branch,SME desk,Standard review,581,96
+KYC-00377,Individual,Digital,Retail desk,Standard review,2155,96
+KYC-00378,Corporate,Relationship manager,Business desk,Enhanced review,136,168
+KYC-00379,Individual,Digital,Retail desk,Standard review,1096,96
+KYC-00380,Small business,Relationship manager,SME desk,Standard review,1479,96
+KYC-00381,Individual,Digital,Retail desk,Standard review,1432,96
+KYC-00382,Small business,Branch,SME desk,Standard review,782,96
+KYC-00383,Small business,Relationship manager,SME desk,Enhanced review,2109,168
+KYC-00384,Individual,Branch,Retail desk,Standard review,1384,96
+KYC-00385,Individual,Relationship manager,Retail desk,Standard review,2040,96
+KYC-00386,Corporate,Digital,Business desk,Enhanced review,36,168
+KYC-00387,Corporate,Branch,Business desk,Standard review,1629,96
+KYC-00388,Corporate,Branch,Business desk,Enhanced review,1516,168
+KYC-00389,Individual,Digital,Retail desk,Standard review,118,96
+KYC-00390,Corporate,Relationship manager,Business desk,Standard review,1183,96
+KYC-00391,Individual,Branch,Retail desk,Standard review,1154,96
+KYC-00392,Small business,Digital,SME desk,Standard review,651,96
+KYC-00393,Individual,Branch,Retail desk,Standard review,659,96
+KYC-00394,Small business,Branch,SME desk,Standard review,128,96
+KYC-00395,Corporate,Relationship manager,Business desk,Standard review,52,96
+KYC-00396,Small business,Digital,SME desk,Standard review,875,96
+KYC-00397,Individual,Branch,Retail desk,Standard review,143,96
+KYC-00398,Small business,Digital,SME desk,Standard review,220,96
+KYC-00399,Small business,Branch,SME desk,Standard review,2039,96
+KYC-00400,Individual,Digital,Retail desk,Standard review,1617,96
+KYC-00401,Corporate,Relationship manager,Business desk,Enhanced review,1498,168
+KYC-00402,Small business,Digital,SME desk,Standard review,272,96
+KYC-00403,Corporate,Branch,Business desk,Standard review,1226,96
+KYC-00404,Individual,Digital,Retail desk,Standard review,403,96
+KYC-00405,Individual,Digital,Retail desk,Standard review,1710,96
+KYC-00406,Small business,Digital,SME desk,Standard review,1976,96
+KYC-00407,Small business,Relationship manager,SME desk,Standard review,1513,96
+KYC-00408,Corporate,Relationship manager,Business desk,Enhanced review,350,168
+KYC-00409,Individual,Relationship manager,Retail desk,Standard review,811,96
+KYC-00410,Individual,Digital,Retail desk,Standard review,356,96
+KYC-00411,Individual,Branch,Retail desk,Standard review,1503,96
+KYC-00412,Individual,Digital,Retail desk,Standard review,1430,96
+KYC-00413,Small business,Relationship manager,SME desk,Enhanced review,1695,168
+KYC-00414,Corporate,Branch,Business desk,Standard review,409,96
+KYC-00415,Small business,Digital,SME desk,Enhanced review,227,168
+KYC-00416,Corporate,Relationship manager,Business desk,Standard review,1529,96
+KYC-00417,Small business,Relationship manager,SME desk,Enhanced review,1618,168
+KYC-00418,Individual,Relationship manager,Retail desk,Standard review,1708,96
+KYC-00419,Individual,Branch,Retail desk,Standard review,116,96
+KYC-00420,Individual,Branch,Retail desk,Standard review,1377,96
+KYC-00421,Individual,Relationship manager,Retail desk,Standard review,1538,96
+KYC-00422,Individual,Digital,Retail desk,Standard review,1566,96
+KYC-00423,Individual,Digital,Retail desk,Standard review,708,96
+KYC-00424,Individual,Relationship manager,Retail desk,Standard review,1369,96
+KYC-00425,Individual,Digital,Retail desk,Standard review,1524,96
+KYC-00426,Small business,Branch,SME desk,Standard review,37,96
+KYC-00427,Small business,Digital,SME desk,Standard review,25,96
+KYC-00428,Individual,Branch,Retail desk,Standard review,1676,96
+KYC-00429,Corporate,Branch,Business desk,Standard review,874,96
+KYC-00430,Corporate,Relationship manager,Business desk,Enhanced review,2055,168
+KYC-00431,Individual,Branch,Retail desk,Standard review,516,96
+KYC-00432,Individual,Relationship manager,Retail desk,Standard review,956,96
+KYC-00433,Individual,Branch,Retail desk,Standard review,865,96
+KYC-00434,Individual,Digital,Retail desk,Standard review,114,96
+KYC-00435,Corporate,Branch,Business desk,Standard review,1080,96
+KYC-00436,Small business,Branch,SME desk,Standard review,1962,96
+KYC-00437,Small business,Branch,SME desk,Standard review,1606,96
+KYC-00438,Small business,Digital,SME desk,Standard review,701,96
+KYC-00439,Individual,Digital,Retail desk,Standard review,1860,96
+KYC-00440,Small business,Digital,SME desk,Standard review,2102,96
+KYC-00441,Small business,Branch,SME desk,Standard review,1493,96
+KYC-00442,Individual,Digital,Retail desk,Standard review,1546,96
+KYC-00443,Individual,Digital,Retail desk,Standard review,1801,96
+KYC-00444,Corporate,Relationship manager,Business desk,Enhanced review,1680,168
+KYC-00445,Small business,Digital,SME desk,Standard review,1673,96
+KYC-00446,Small business,Digital,SME desk,Enhanced review,102,168
+KYC-00447,Individual,Digital,Retail desk,Standard review,2131,96
+KYC-00448,Small business,Digital,SME desk,Standard review,140,96
+KYC-00449,Individual,Digital,Retail desk,Enhanced review,630,168
+KYC-00450,Small business,Branch,SME desk,Standard review,2110,96
+KYC-00451,Corporate,Branch,Business desk,Enhanced review,706,168
+KYC-00452,Small business,Digital,SME desk,Enhanced review,1293,168
+KYC-00453,Small business,Relationship manager,SME desk,Standard review,1445,96
+KYC-00454,Corporate,Branch,Business desk,Standard review,58,96
+KYC-00455,Individual,Branch,Retail desk,Enhanced review,758,168
+KYC-00456,Individual,Digital,Retail desk,Standard review,2068,96
+KYC-00457,Small business,Relationship manager,SME desk,Standard review,121,96
+KYC-00458,Individual,Digital,Retail desk,Standard review,2070,96
+KYC-00459,Small business,Digital,SME desk,Standard review,8,96
+KYC-00460,Small business,Digital,SME desk,Standard review,2118,96
+KYC-00461,Small business,Digital,SME desk,Enhanced review,1748,168
+KYC-00462,Small business,Digital,SME desk,Enhanced review,1540,168
+KYC-00463,Small business,Digital,SME desk,Standard review,193,96
+KYC-00464,Corporate,Digital,Business desk,Standard review,510,96
+KYC-00465,Individual,Branch,Retail desk,Standard review,85,96
+KYC-00466,Individual,Relationship manager,Retail desk,Standard review,626,96
+KYC-00467,Individual,Digital,Retail desk,Standard review,1268,96
+KYC-00468,Individual,Relationship manager,Retail desk,Standard review,271,96
+KYC-00469,Small business,Digital,SME desk,Standard review,1047,96
+KYC-00470,Individual,Digital,Retail desk,Standard review,1992,96
+KYC-00471,Individual,Digital,Retail desk,Standard review,1952,96
+KYC-00472,Individual,Relationship manager,Retail desk,Standard review,1009,96
+KYC-00473,Individual,Relationship manager,Retail desk,Standard review,669,96
+KYC-00474,Individual,Digital,Retail desk,Standard review,1477,96
+KYC-00475,Small business,Digital,SME desk,Standard review,1684,96
+KYC-00476,Small business,Branch,SME desk,Enhanced review,803,168
+KYC-00477,Corporate,Digital,Business desk,Standard review,653,96
+KYC-00478,Individual,Relationship manager,Retail desk,Standard review,678,96
+KYC-00479,Small business,Branch,SME desk,Enhanced review,561,168
+KYC-00480,Corporate,Relationship manager,Business desk,Standard review,1755,96
+KYC-00481,Individual,Digital,Retail desk,Enhanced review,211,168
+KYC-00482,Small business,Branch,SME desk,Standard review,1510,96
+KYC-00483,Small business,Branch,SME desk,Standard review,1857,96
+KYC-00484,Corporate,Relationship manager,Business desk,Standard review,504,96
+KYC-00485,Individual,Digital,Retail desk,Enhanced review,256,168
+KYC-00486,Individual,Branch,Retail desk,Standard review,1103,96
+KYC-00487,Individual,Digital,Retail desk,Enhanced review,937,168
+KYC-00488,Individual,Relationship manager,Retail desk,Standard review,495,96
+KYC-00489,Individual,Branch,Retail desk,Standard review,1342,96
+KYC-00490,Small business,Digital,SME desk,Standard review,746,96
+KYC-00491,Individual,Digital,Retail desk,Standard review,784,96
+KYC-00492,Individual,Digital,Retail desk,Standard review,1154,96
+KYC-00493,Small business,Digital,SME desk,Standard review,1559,96
+KYC-00494,Small business,Branch,SME desk,Standard review,1590,96
+KYC-00495,Small business,Digital,SME desk,Enhanced review,706,168
+KYC-00496,Individual,Digital,Retail desk,Standard review,1644,96
+KYC-00497,Individual,Branch,Retail desk,Enhanced review,516,168
+KYC-00498,Small business,Digital,SME desk,Standard review,710,96
+KYC-00499,Small business,Digital,SME desk,Standard review,1107,96
+KYC-00500,Individual,Branch,Retail desk,Standard review,1386,96
+KYC-00501,Small business,Branch,SME desk,Enhanced review,1251,168
+KYC-00502,Individual,Relationship manager,Retail desk,Standard review,799,96
+KYC-00503,Small business,Digital,SME desk,Standard review,546,96
+KYC-00504,Individual,Digital,Retail desk,Standard review,617,96
+KYC-00505,Individual,Digital,Retail desk,Standard review,2144,96
+KYC-00506,Individual,Digital,Retail desk,Standard review,187,96
+KYC-00507,Small business,Branch,SME desk,Standard review,1282,96
+KYC-00508,Corporate,Relationship manager,Business desk,Standard review,945,96
+KYC-00509,Individual,Digital,Retail desk,Standard review,578,96
+KYC-00510,Individual,Digital,Retail desk,Enhanced review,626,168
+KYC-00511,Individual,Digital,Retail desk,Standard review,1566,96
+KYC-00512,Individual,Digital,Retail desk,Standard review,62,96
+KYC-00513,Individual,Digital,Retail desk,Standard review,1687,96
+KYC-00514,Small business,Digital,SME desk,Standard review,875,96
+KYC-00515,Individual,Digital,Retail desk,Standard review,1080,96
+KYC-00516,Individual,Digital,Retail desk,Standard review,305,96
+KYC-00517,Individual,Branch,Retail desk,Standard review,1879,96
+KYC-00518,Small business,Digital,SME desk,Enhanced review,162,168
+KYC-00519,Small business,Branch,SME desk,Standard review,1959,96
+KYC-00520,Individual,Digital,Retail desk,Standard review,1491,96
+KYC-00521,Individual,Digital,Retail desk,Standard review,909,96
+KYC-00522,Individual,Relationship manager,Retail desk,Standard review,1117,96
+KYC-00523,Small business,Digital,SME desk,Standard review,594,96
+KYC-00524,Individual,Branch,Retail desk,Standard review,584,96
+KYC-00525,Individual,Relationship manager,Retail desk,Standard review,519,96
+KYC-00526,Small business,Digital,SME desk,Enhanced review,1214,168
+KYC-00527,Individual,Digital,Retail desk,Standard review,1110,96
+KYC-00528,Small business,Digital,SME desk,Standard review,95,96
+KYC-00529,Individual,Branch,Retail desk,Standard review,476,96
+KYC-00530,Individual,Digital,Retail desk,Enhanced review,746,168
+KYC-00531,Individual,Branch,Retail desk,Standard review,445,96
+KYC-00532,Individual,Digital,Retail desk,Standard review,2108,96
+KYC-00533,Individual,Digital,Retail desk,Standard review,1277,96
+KYC-00534,Small business,Digital,SME desk,Standard review,2,96
+KYC-00535,Individual,Branch,Retail desk,Standard review,995,96
+KYC-00536,Corporate,Relationship manager,Business desk,Standard review,2079,96
+KYC-00537,Small business,Branch,SME desk,Enhanced review,1842,168
+KYC-00538,Small business,Digital,SME desk,Standard review,1320,96
+KYC-00539,Individual,Branch,Retail desk,Standard review,365,96
+KYC-00540,Individual,Relationship manager,Retail desk,Enhanced review,1858,168
+KYC-00541,Individual,Digital,Retail desk,Standard review,2040,96
+KYC-00542,Individual,Relationship manager,Retail desk,Standard review,1182,96
+KYC-00543,Small business,Digital,SME desk,Standard review,2015,96
+KYC-00544,Small business,Branch,SME desk,Standard review,441,96
+KYC-00545,Individual,Relationship manager,Retail desk,Standard review,1912,96
+KYC-00546,Corporate,Relationship manager,Business desk,Enhanced review,683,168
+KYC-00547,Individual,Digital,Retail desk,Standard review,1201,96
+KYC-00548,Individual,Digital,Retail desk,Standard review,1516,96
+KYC-00549,Individual,Branch,Retail desk,Standard review,611,96
+KYC-00550,Individual,Digital,Retail desk,Standard review,968,96
+KYC-00551,Individual,Branch,Retail desk,Standard review,1414,96
+KYC-00552,Small business,Branch,SME desk,Enhanced review,233,168
+KYC-00553,Corporate,Relationship manager,Business desk,Standard review,1985,96
+KYC-00554,Individual,Branch,Retail desk,Standard review,2018,96
+KYC-00555,Small business,Relationship manager,SME desk,Enhanced review,1018,168
+KYC-00556,Individual,Digital,Retail desk,Standard review,1121,96
+KYC-00557,Individual,Digital,Retail desk,Standard review,163,96
+KYC-00558,Individual,Relationship manager,Retail desk,Standard review,948,96
+KYC-00559,Individual,Relationship manager,Retail desk,Enhanced review,1843,168
+KYC-00560,Corporate,Relationship manager,Business desk,Standard review,719,96
+KYC-00561,Individual,Digital,Retail desk,Standard review,821,96
+KYC-00562,Corporate,Relationship manager,Business desk,Enhanced review,345,168
+KYC-00563,Individual,Relationship manager,Retail desk,Enhanced review,427,168
+KYC-00564,Corporate,Relationship manager,Business desk,Standard review,700,96
+KYC-00565,Individual,Branch,Retail desk,Standard review,1215,96
+KYC-00566,Individual,Branch,Retail desk,Standard review,885,96
+KYC-00567,Individual,Digital,Retail desk,Standard review,123,96
+KYC-00568,Small business,Digital,SME desk,Standard review,2154,96
+KYC-00569,Corporate,Relationship manager,Business desk,Enhanced review,584,168
+KYC-00570,Individual,Digital,Retail desk,Standard review,1717,96
+KYC-00571,Individual,Digital,Retail desk,Standard review,722,96
+KYC-00572,Small business,Relationship manager,SME desk,Enhanced review,1911,168
+KYC-00573,Individual,Digital,Retail desk,Standard review,1347,96
+KYC-00574,Individual,Digital,Retail desk,Standard review,1187,96
+KYC-00575,Small business,Digital,SME desk,Standard review,21,96
+KYC-00576,Small business,Relationship manager,SME desk,Enhanced review,488,168
+KYC-00577,Individual,Relationship manager,Retail desk,Standard review,934,96
+KYC-00578,Individual,Branch,Retail desk,Enhanced review,639,168
+KYC-00579,Small business,Branch,SME desk,Standard review,83,96
+KYC-00580,Individual,Relationship manager,Retail desk,Standard review,619,96
+KYC-00581,Corporate,Relationship manager,Business desk,Standard review,1575,96
+KYC-00582,Individual,Branch,Retail desk,Standard review,207,96
+KYC-00583,Individual,Digital,Retail desk,Standard review,714,96
+KYC-00584,Individual,Digital,Retail desk,Standard review,1623,96
+KYC-00585,Individual,Branch,Retail desk,Standard review,1078,96
+KYC-00586,Small business,Relationship manager,SME desk,Standard review,603,96
+KYC-00587,Individual,Relationship manager,Retail desk,Standard review,704,96
+KYC-00588,Small business,Digital,SME desk,Enhanced review,2136,168
+KYC-00589,Corporate,Digital,Business desk,Enhanced review,143,168
+KYC-00590,Small business,Branch,SME desk,Enhanced review,966,168
+KYC-00591,Individual,Digital,Retail desk,Standard review,280,96
+KYC-00592,Small business,Digital,SME desk,Standard review,217,96
+KYC-00593,Small business,Branch,SME desk,Standard review,1600,96
+KYC-00594,Small business,Relationship manager,SME desk,Standard review,1374,96
+KYC-00595,Small business,Digital,SME desk,Enhanced review,1533,168
+KYC-00596,Small business,Digital,SME desk,Enhanced review,1263,168
+KYC-00597,Individual,Relationship manager,Retail desk,Standard review,549,96
+KYC-00598,Individual,Digital,Retail desk,Standard review,1494,96
+KYC-00599,Small business,Digital,SME desk,Standard review,17,96
+KYC-00600,Small business,Digital,SME desk,Standard review,1015,96
+KYC-00601,Individual,Branch,Retail desk,Standard review,2044,96
+KYC-00602,Individual,Digital,Retail desk,Standard review,151,96
+KYC-00603,Corporate,Relationship manager,Business desk,Standard review,1483,96
+KYC-00604,Individual,Digital,Retail desk,Standard review,1821,96
+KYC-00605,Corporate,Relationship manager,Business desk,Enhanced review,2017,168
+KYC-00606,Small business,Relationship manager,SME desk,Enhanced review,1497,168
+KYC-00607,Small business,Branch,SME desk,Enhanced review,730,168
+KYC-00608,Individual,Relationship manager,Retail desk,Standard review,1741,96
+KYC-00609,Corporate,Relationship manager,Business desk,Standard review,359,96
+KYC-00610,Individual,Digital,Retail desk,Enhanced review,790,168
+KYC-00611,Individual,Branch,Retail desk,Standard review,961,96
+KYC-00612,Individual,Digital,Retail desk,Standard review,2069,96
+KYC-00613,Individual,Branch,Retail desk,Standard review,1730,96
+KYC-00614,Individual,Relationship manager,Retail desk,Standard review,900,96
+KYC-00615,Individual,Branch,Retail desk,Standard review,1296,96
+KYC-00616,Individual,Relationship manager,Retail desk,Standard review,77,96
+KYC-00617,Small business,Branch,SME desk,Standard review,750,96
+KYC-00618,Individual,Relationship manager,Retail desk,Standard review,1519,96
+KYC-00619,Individual,Digital,Retail desk,Standard review,1340,96
+KYC-00620,Corporate,Relationship manager,Business desk,Enhanced review,1846,168
+KYC-00621,Corporate,Relationship manager,Business desk,Standard review,1150,96
+KYC-00622,Corporate,Relationship manager,Business desk,Enhanced review,2110,168
+KYC-00623,Corporate,Relationship manager,Business desk,Enhanced review,809,168
+KYC-00624,Corporate,Branch,Business desk,Enhanced review,2043,168
+KYC-00625,Corporate,Relationship manager,Business desk,Standard review,745,96
+KYC-00626,Small business,Branch,SME desk,Standard review,1534,96
+KYC-00627,Corporate,Relationship manager,Business desk,Standard review,374,96
+KYC-00628,Individual,Digital,Retail desk,Standard review,616,96
+KYC-00629,Individual,Branch,Retail desk,Enhanced review,876,168
+KYC-00630,Small business,Digital,SME desk,Standard review,1839,96
+KYC-00631,Small business,Digital,SME desk,Standard review,394,96
+KYC-00632,Individual,Digital,Retail desk,Standard review,58,96
+KYC-00633,Small business,Relationship manager,SME desk,Enhanced review,353,168
+KYC-00634,Individual,Digital,Retail desk,Standard review,629,96
+KYC-00635,Corporate,Relationship manager,Business desk,Enhanced review,1710,168
+KYC-00636,Individual,Relationship manager,Retail desk,Standard review,67,96
+KYC-00637,Corporate,Relationship manager,Business desk,Standard review,671,96
+KYC-00638,Individual,Digital,Retail desk,Standard review,2154,96
+KYC-00639,Individual,Digital,Retail desk,Standard review,110,96
+KYC-00640,Individual,Branch,Retail desk,Standard review,1014,96
+KYC-00641,Small business,Digital,SME desk,Standard review,1771,96
+KYC-00642,Small business,Branch,SME desk,Standard review,624,96
+KYC-00643,Individual,Digital,Retail desk,Standard review,383,96
+KYC-00644,Individual,Relationship manager,Retail desk,Standard review,783,96
+KYC-00645,Corporate,Relationship manager,Business desk,Enhanced review,558,168
+KYC-00646,Individual,Digital,Retail desk,Standard review,1469,96
+KYC-00647,Small business,Relationship manager,SME desk,Standard review,1187,96
+KYC-00648,Individual,Digital,Retail desk,Standard review,257,96
+KYC-00649,Individual,Digital,Retail desk,Standard review,658,96
+KYC-00650,Corporate,Relationship manager,Business desk,Standard review,1071,96
+KYC-00651,Individual,Digital,Retail desk,Standard review,826,96
+KYC-00652,Corporate,Relationship manager,Business desk,Standard review,1497,96
+KYC-00653,Small business,Digital,SME desk,Standard review,354,96
+KYC-00654,Small business,Digital,SME desk,Standard review,1565,96
+KYC-00655,Corporate,Relationship manager,Business desk,Enhanced review,1245,168
+KYC-00656,Small business,Digital,SME desk,Standard review,1478,96
+KYC-00657,Small business,Digital,SME desk,Standard review,863,96
+KYC-00658,Individual,Relationship manager,Retail desk,Enhanced review,1229,168
+KYC-00659,Individual,Digital,Retail desk,Standard review,1575,96
+KYC-00660,Individual,Digital,Retail desk,Standard review,1767,96
+KYC-00661,Small business,Branch,SME desk,Standard review,669,96
+KYC-00662,Corporate,Relationship manager,Business desk,Standard review,351,96
+KYC-00663,Small business,Digital,SME desk,Standard review,929,96
+KYC-00664,Individual,Branch,Retail desk,Standard review,1389,96
+KYC-00665,Small business,Digital,SME desk,Enhanced review,660,168
+KYC-00666,Small business,Digital,SME desk,Enhanced review,40,168
+KYC-00667,Small business,Relationship manager,SME desk,Standard review,1058,96
+KYC-00668,Corporate,Relationship manager,Business desk,Standard review,277,96
+KYC-00669,Corporate,Relationship manager,Business desk,Enhanced review,1448,168
+KYC-00670,Individual,Branch,Retail desk,Standard review,1589,96
+KYC-00671,Individual,Relationship manager,Retail desk,Standard review,1296,96
+KYC-00672,Individual,Digital,Retail desk,Standard review,945,96
+KYC-00673,Individual,Digital,Retail desk,Standard review,69,96
+KYC-00674,Small business,Branch,SME desk,Standard review,1033,96
+KYC-00675,Small business,Digital,SME desk,Standard review,1771,96
+KYC-00676,Small business,Relationship manager,SME desk,Standard review,1706,96
+KYC-00677,Small business,Relationship manager,SME desk,Standard review,734,96
+KYC-00678,Corporate,Relationship manager,Business desk,Enhanced review,1914,168
+KYC-00679,Corporate,Relationship manager,Business desk,Standard review,1899,96
+KYC-00680,Small business,Relationship manager,SME desk,Standard review,1060,96
+KYC-00681,Small business,Relationship manager,SME desk,Standard review,2063,96
+KYC-00682,Individual,Digital,Retail desk,Standard review,1128,96
+KYC-00683,Individual,Digital,Retail desk,Standard review,927,96
+KYC-00684,Individual,Branch,Retail desk,Standard review,476,96
+KYC-00685,Small business,Relationship manager,SME desk,Standard review,819,96
+KYC-00686,Small business,Digital,SME desk,Enhanced review,1746,168
+KYC-00687,Small business,Branch,SME desk,Enhanced review,1677,168
+KYC-00688,Corporate,Relationship manager,Business desk,Standard review,287,96
+KYC-00689,Individual,Digital,Retail desk,Standard review,713,96
+KYC-00690,Individual,Digital,Retail desk,Standard review,2024,96
+KYC-00691,Corporate,Branch,Business desk,Standard review,887,96
+KYC-00692,Corporate,Branch,Business desk,Enhanced review,1922,168
+KYC-00693,Individual,Digital,Retail desk,Standard review,1862,96
+KYC-00694,Individual,Relationship manager,Retail desk,Enhanced review,1602,168
+KYC-00695,Individual,Digital,Retail desk,Standard review,194,96
+KYC-00696,Individual,Digital,Retail desk,Standard review,1067,96
+KYC-00697,Individual,Relationship manager,Retail desk,Standard review,895,96
+KYC-00698,Corporate,Relationship manager,Business desk,Standard review,475,96
+KYC-00699,Individual,Digital,Retail desk,Enhanced review,641,168
+KYC-00700,Individual,Digital,Retail desk,Standard review,600,96
+KYC-00701,Individual,Branch,Retail desk,Enhanced review,1171,168
+KYC-00702,Small business,Digital,SME desk,Standard review,877,96
+KYC-00703,Individual,Relationship manager,Retail desk,Standard review,1944,96
+KYC-00704,Individual,Digital,Retail desk,Standard review,213,96
+KYC-00705,Corporate,Relationship manager,Business desk,Enhanced review,1414,168
+KYC-00706,Individual,Branch,Retail desk,Standard review,894,96
+KYC-00707,Small business,Digital,SME desk,Standard review,509,96
+KYC-00708,Corporate,Relationship manager,Business desk,Enhanced review,1165,168
+KYC-00709,Corporate,Digital,Business desk,Standard review,618,96
+KYC-00710,Corporate,Relationship manager,Business desk,Standard review,841,96
+KYC-00711,Individual,Digital,Retail desk,Standard review,313,96
+KYC-00712,Small business,Digital,SME desk,Standard review,1908,96
+KYC-00713,Individual,Digital,Retail desk,Standard review,870,96
+KYC-00714,Small business,Relationship manager,SME desk,Enhanced review,1548,168
+KYC-00715,Small business,Digital,SME desk,Standard review,395,96
+KYC-00716,Small business,Branch,SME desk,Standard review,1261,96
+KYC-00717,Small business,Digital,SME desk,Enhanced review,1436,168
+KYC-00718,Corporate,Digital,Business desk,Standard review,238,96
+KYC-00719,Individual,Relationship manager,Retail desk,Standard review,649,96
+KYC-00720,Individual,Digital,Retail desk,Standard review,388,96
+KYC-00721,Individual,Branch,Retail desk,Standard review,821,96
+KYC-00722,Individual,Branch,Retail desk,Standard review,1309,96
+KYC-00723,Small business,Relationship manager,SME desk,Standard review,89,96
+KYC-00724,Individual,Branch,Retail desk,Standard review,33,96
+KYC-00725,Individual,Digital,Retail desk,Standard review,1733,96
+KYC-00726,Individual,Digital,Retail desk,Standard review,2141,96
+KYC-00727,Individual,Digital,Retail desk,Standard review,1747,96
+KYC-00728,Small business,Digital,SME desk,Standard review,1724,96
+KYC-00729,Individual,Branch,Retail desk,Standard review,115,96
+KYC-00730,Individual,Relationship manager,Retail desk,Standard review,1311,96
+KYC-00731,Small business,Digital,SME desk,Standard review,94,96
+KYC-00732,Corporate,Relationship manager,Business desk,Enhanced review,939,168
+KYC-00733,Small business,Branch,SME desk,Standard review,658,96
+KYC-00734,Individual,Digital,Retail desk,Standard review,1396,96
+KYC-00735,Small business,Digital,SME desk,Enhanced review,879,168
+KYC-00736,Individual,Digital,Retail desk,Standard review,1100,96
+KYC-00737,Small business,Digital,SME desk,Enhanced review,212,168
+KYC-00738,Small business,Relationship manager,SME desk,Enhanced review,1742,168
+KYC-00739,Small business,Digital,SME desk,Enhanced review,89,168
+KYC-00740,Corporate,Digital,Business desk,Standard review,946,96
+KYC-00741,Individual,Relationship manager,Retail desk,Standard review,417,96
+KYC-00742,Small business,Digital,SME desk,Standard review,2044,96
+KYC-00743,Small business,Digital,SME desk,Standard review,1198,96
+KYC-00744,Small business,Digital,SME desk,Standard review,470,96
+KYC-00745,Individual,Digital,Retail desk,Standard review,1977,96
+KYC-00746,Individual,Branch,Retail desk,Standard review,220,96
+KYC-00747,Corporate,Relationship manager,Business desk,Standard review,442,96
+KYC-00748,Small business,Digital,SME desk,Enhanced review,71,168
+KYC-00749,Individual,Branch,Retail desk,Standard review,1889,96
+KYC-00750,Small business,Branch,SME desk,Standard review,2017,96
+KYC-00751,Corporate,Relationship manager,Business desk,Standard review,961,96
+KYC-00752,Small business,Branch,SME desk,Standard review,194,96
+KYC-00753,Small business,Branch,SME desk,Standard review,1736,96
+KYC-00754,Individual,Digital,Retail desk,Standard review,1097,96
+KYC-00755,Small business,Branch,SME desk,Standard review,1879,96
+KYC-00756,Individual,Branch,Retail desk,Standard review,1122,96
+KYC-00757,Individual,Digital,Retail desk,Standard review,765,96
+KYC-00758,Individual,Relationship manager,Retail desk,Standard review,373,96
+KYC-00759,Small business,Branch,SME desk,Standard review,1934,96
+KYC-00760,Corporate,Digital,Business desk,Standard review,1048,96
+KYC-00761,Small business,Branch,SME desk,Standard review,1962,96
+KYC-00762,Individual,Digital,Retail desk,Standard review,925,96
+KYC-00763,Individual,Digital,Retail desk,Standard review,416,96
+KYC-00764,Individual,Branch,Retail desk,Enhanced review,501,168
+KYC-00765,Individual,Digital,Retail desk,Standard review,836,96
+KYC-00766,Corporate,Relationship manager,Business desk,Standard review,2073,96
+KYC-00767,Individual,Relationship manager,Retail desk,Standard review,672,96
+KYC-00768,Small business,Branch,SME desk,Standard review,1794,96
+KYC-00769,Corporate,Relationship manager,Business desk,Enhanced review,2011,168
+KYC-00770,Small business,Digital,SME desk,Standard review,962,96
+KYC-00771,Individual,Digital,Retail desk,Standard review,2099,96
+KYC-00772,Small business,Branch,SME desk,Enhanced review,546,168
+KYC-00773,Individual,Digital,Retail desk,Standard review,248,96
+KYC-00774,Individual,Relationship manager,Retail desk,Standard review,215,96
+KYC-00775,Individual,Digital,Retail desk,Standard review,2136,96
+KYC-00776,Individual,Relationship manager,Retail desk,Standard review,674,96
+KYC-00777,Small business,Digital,SME desk,Standard review,2148,96
+KYC-00778,Corporate,Branch,Business desk,Standard review,2025,96
+KYC-00779,Small business,Digital,SME desk,Standard review,1432,96
+KYC-00780,Corporate,Branch,Business desk,Enhanced review,756,168
+KYC-00781,Small business,Relationship manager,SME desk,Standard review,354,96
+KYC-00782,Individual,Digital,Retail desk,Standard review,1624,96
+KYC-00783,Small business,Branch,SME desk,Standard review,857,96
+KYC-00784,Small business,Digital,SME desk,Standard review,958,96
+KYC-00785,Small business,Digital,SME desk,Standard review,1387,96
+KYC-00786,Small business,Digital,SME desk,Enhanced review,1051,168
+KYC-00787,Individual,Branch,Retail desk,Standard review,1694,96
+KYC-00788,Small business,Relationship manager,SME desk,Standard review,977,96
+KYC-00789,Individual,Digital,Retail desk,Standard review,649,96
+KYC-00790,Individual,Branch,Retail desk,Standard review,15,96
+KYC-00791,Individual,Relationship manager,Retail desk,Standard review,1169,96
+KYC-00792,Small business,Digital,SME desk,Standard review,1988,96
+KYC-00793,Individual,Digital,Retail desk,Standard review,959,96
+KYC-00794,Individual,Relationship manager,Retail desk,Standard review,2053,96
+KYC-00795,Small business,Relationship manager,SME desk,Standard review,1894,96
+KYC-00796,Individual,Relationship manager,Retail desk,Standard review,558,96
+KYC-00797,Individual,Relationship manager,Retail desk,Standard review,1370,96
+KYC-00798,Small business,Relationship manager,SME desk,Enhanced review,1381,168
+KYC-00799,Individual,Relationship manager,Retail desk,Standard review,490,96
+KYC-00800,Small business,Relationship manager,SME desk,Standard review,774,96
+KYC-00801,Small business,Branch,SME desk,Standard review,925,96
+KYC-00802,Individual,Branch,Retail desk,Enhanced review,404,168
+KYC-00803,Individual,Relationship manager,Retail desk,Standard review,588,96
+KYC-00804,Individual,Branch,Retail desk,Standard review,468,96
+KYC-00805,Small business,Digital,SME desk,Standard review,1885,96
+KYC-00806,Individual,Digital,Retail desk,Standard review,799,96
+KYC-00807,Small business,Branch,SME desk,Enhanced review,1003,168
+KYC-00808,Corporate,Digital,Business desk,Standard review,94,96
+KYC-00809,Small business,Branch,SME desk,Standard review,663,96
+KYC-00810,Small business,Digital,SME desk,Standard review,1228,96
+KYC-00811,Individual,Digital,Retail desk,Standard review,892,96
+KYC-00812,Small business,Digital,SME desk,Enhanced review,1561,168
+KYC-00813,Corporate,Relationship manager,Business desk,Standard review,1693,96
+KYC-00814,Individual,Branch,Retail desk,Standard review,997,96
+KYC-00815,Small business,Branch,SME desk,Standard review,1199,96
+KYC-00816,Corporate,Digital,Business desk,Standard review,1230,96
+KYC-00817,Small business,Digital,SME desk,Standard review,1586,96
+KYC-00818,Individual,Branch,Retail desk,Standard review,1203,96
+KYC-00819,Individual,Branch,Retail desk,Standard review,1836,96
+KYC-00820,Corporate,Branch,Business desk,Standard review,1880,96
+KYC-00821,Corporate,Relationship manager,Business desk,Standard review,1946,96
+KYC-00822,Individual,Relationship manager,Retail desk,Enhanced review,1835,168
+KYC-00823,Small business,Digital,SME desk,Standard review,366,96
+KYC-00824,Small business,Digital,SME desk,Standard review,1938,96
+KYC-00825,Small business,Digital,SME desk,Standard review,436,96
+KYC-00826,Small business,Relationship manager,SME desk,Standard review,1618,96
+KYC-00827,Corporate,Relationship manager,Business desk,Enhanced review,1897,168
+KYC-00828,Small business,Digital,SME desk,Standard review,1278,96
+KYC-00829,Individual,Branch,Retail desk,Enhanced review,412,168
+KYC-00830,Individual,Relationship manager,Retail desk,Standard review,1534,96
+KYC-00831,Individual,Relationship manager,Retail desk,Enhanced review,998,168
+KYC-00832,Individual,Relationship manager,Retail desk,Standard review,1981,96
+KYC-00833,Small business,Branch,SME desk,Standard review,1141,96
+KYC-00834,Individual,Relationship manager,Retail desk,Standard review,1090,96
+KYC-00835,Corporate,Digital,Business desk,Standard review,762,96
+KYC-00836,Individual,Digital,Retail desk,Standard review,1615,96
+KYC-00837,Small business,Digital,SME desk,Standard review,1067,96
+KYC-00838,Individual,Digital,Retail desk,Enhanced review,875,168
+KYC-00839,Individual,Branch,Retail desk,Standard review,1844,96
+KYC-00840,Individual,Branch,Retail desk,Standard review,1601,96
+KYC-00841,Individual,Digital,Retail desk,Standard review,1528,96
+KYC-00842,Small business,Relationship manager,SME desk,Standard review,674,96
+KYC-00843,Corporate,Digital,Business desk,Enhanced review,343,168
+KYC-00844,Individual,Digital,Retail desk,Standard review,436,96
+KYC-00845,Individual,Relationship manager,Retail desk,Standard review,1771,96
+KYC-00846,Small business,Branch,SME desk,Enhanced review,383,168
+KYC-00847,Individual,Branch,Retail desk,Enhanced review,449,168
+KYC-00848,Individual,Digital,Retail desk,Standard review,747,96
+KYC-00849,Individual,Relationship manager,Retail desk,Standard review,1026,96
+KYC-00850,Small business,Branch,SME desk,Standard review,1685,96
+KYC-00851,Individual,Digital,Retail desk,Standard review,1677,96
+KYC-00852,Individual,Digital,Retail desk,Enhanced review,1035,168
+KYC-00853,Small business,Digital,SME desk,Standard review,2054,96
+KYC-00854,Corporate,Relationship manager,Business desk,Standard review,608,96
+KYC-00855,Individual,Digital,Retail desk,Standard review,1570,96
+KYC-00856,Small business,Digital,SME desk,Standard review,971,96
+KYC-00857,Individual,Digital,Retail desk,Standard review,79,96
+KYC-00858,Small business,Relationship manager,SME desk,Standard review,1647,96
+KYC-00859,Individual,Digital,Retail desk,Standard review,754,96
+KYC-00860,Corporate,Relationship manager,Business desk,Standard review,289,96
+KYC-00861,Individual,Digital,Retail desk,Enhanced review,1006,168
+KYC-00862,Corporate,Relationship manager,Business desk,Enhanced review,1086,168
+KYC-00863,Individual,Relationship manager,Retail desk,Enhanced review,2044,168
+KYC-00864,Individual,Digital,Retail desk,Standard review,1484,96
+KYC-00865,Individual,Digital,Retail desk,Standard review,1134,96
+KYC-00866,Individual,Digital,Retail desk,Standard review,281,96
+KYC-00867,Small business,Branch,SME desk,Standard review,760,96
+KYC-00868,Individual,Digital,Retail desk,Standard review,372,96
+KYC-00869,Individual,Digital,Retail desk,Standard review,970,96
+KYC-00870,Individual,Digital,Retail desk,Standard review,1981,96
+KYC-00871,Individual,Branch,Retail desk,Standard review,1668,96
+KYC-00872,Small business,Relationship manager,SME desk,Standard review,1999,96
+KYC-00873,Small business,Branch,SME desk,Standard review,165,96
+KYC-00874,Individual,Digital,Retail desk,Standard review,1592,96
+KYC-00875,Corporate,Relationship manager,Business desk,Standard review,1815,96
+KYC-00876,Small business,Digital,SME desk,Standard review,859,96
+KYC-00877,Small business,Digital,SME desk,Standard review,1429,96
+KYC-00878,Small business,Digital,SME desk,Standard review,860,96
+KYC-00879,Individual,Branch,Retail desk,Standard review,257,96
+KYC-00880,Individual,Digital,Retail desk,Standard review,300,96
+KYC-00881,Small business,Digital,SME desk,Enhanced review,317,168
+KYC-00882,Corporate,Relationship manager,Business desk,Enhanced review,1493,168
+KYC-00883,Small business,Relationship manager,SME desk,Standard review,2132,96
+KYC-00884,Individual,Digital,Retail desk,Standard review,1049,96
+KYC-00885,Individual,Branch,Retail desk,Standard review,274,96
+KYC-00886,Corporate,Digital,Business desk,Enhanced review,2066,168
+KYC-00887,Small business,Branch,SME desk,Enhanced review,142,168
+KYC-00888,Individual,Digital,Retail desk,Standard review,565,96
+KYC-00889,Individual,Relationship manager,Retail desk,Standard review,253,96
+KYC-00890,Individual,Relationship manager,Retail desk,Standard review,2029,96
+KYC-00891,Individual,Relationship manager,Retail desk,Standard review,1851,96
+KYC-00892,Small business,Relationship manager,SME desk,Enhanced review,1219,168
+KYC-00893,Individual,Digital,Retail desk,Standard review,1916,96
+KYC-00894,Corporate,Branch,Business desk,Enhanced review,1022,168
+KYC-00895,Corporate,Relationship manager,Business desk,Enhanced review,418,168
+KYC-00896,Small business,Relationship manager,SME desk,Standard review,1041,96
+KYC-00897,Small business,Relationship manager,SME desk,Enhanced review,1211,168
+KYC-00898,Small business,Digital,SME desk,Standard review,958,96
+KYC-00899,Small business,Branch,SME desk,Standard review,1503,96
+KYC-00900,Individual,Digital,Retail desk,Standard review,302,96
+KYC-00901,Small business,Digital,SME desk,Standard review,526,96
+KYC-00902,Corporate,Relationship manager,Business desk,Standard review,149,96
+KYC-00903,Individual,Digital,Retail desk,Standard review,1100,96
+KYC-00904,Small business,Digital,SME desk,Standard review,1824,96
+KYC-00905,Individual,Branch,Retail desk,Standard review,446,96
+KYC-00906,Individual,Relationship manager,Retail desk,Standard review,431,96
+KYC-00907,Corporate,Relationship manager,Business desk,Enhanced review,316,168
+KYC-00908,Individual,Digital,Retail desk,Standard review,943,96
+KYC-00909,Small business,Digital,SME desk,Standard review,960,96
+KYC-00910,Small business,Branch,SME desk,Standard review,247,96
+KYC-00911,Corporate,Relationship manager,Business desk,Enhanced review,374,168
+KYC-00912,Corporate,Relationship manager,Business desk,Enhanced review,1828,168
+KYC-00913,Individual,Branch,Retail desk,Standard review,1116,96
+KYC-00914,Individual,Branch,Retail desk,Standard review,684,96
+KYC-00915,Small business,Digital,SME desk,Standard review,393,96
+KYC-00916,Individual,Digital,Retail desk,Standard review,1736,96
+KYC-00917,Corporate,Relationship manager,Business desk,Standard review,815,96
+KYC-00918,Individual,Branch,Retail desk,Standard review,1172,96
+KYC-00919,Small business,Branch,SME desk,Standard review,1202,96
+KYC-00920,Individual,Digital,Retail desk,Standard review,1790,96
+KYC-00921,Individual,Digital,Retail desk,Standard review,904,96
+KYC-00922,Individual,Digital,Retail desk,Standard review,779,96
+KYC-00923,Small business,Digital,SME desk,Enhanced review,1001,168
+KYC-00924,Individual,Branch,Retail desk,Enhanced review,1675,168
+KYC-00925,Individual,Digital,Retail desk,Standard review,542,96
+KYC-00926,Individual,Digital,Retail desk,Standard review,378,96
+KYC-00927,Small business,Relationship manager,SME desk,Standard review,2133,96
+KYC-00928,Corporate,Relationship manager,Business desk,Enhanced review,1553,168
+KYC-00929,Corporate,Relationship manager,Business desk,Standard review,521,96
+KYC-00930,Individual,Relationship manager,Retail desk,Standard review,1370,96
+KYC-00931,Individual,Branch,Retail desk,Standard review,363,96
+KYC-00932,Corporate,Relationship manager,Business desk,Enhanced review,2082,168
+KYC-00933,Individual,Relationship manager,Retail desk,Standard review,895,96
+KYC-00934,Individual,Relationship manager,Retail desk,Standard review,177,96
+KYC-00935,Small business,Digital,SME desk,Enhanced review,936,168
+KYC-00936,Corporate,Relationship manager,Business desk,Enhanced review,81,168
+KYC-00937,Individual,Digital,Retail desk,Standard review,1279,96
+KYC-00938,Small business,Branch,SME desk,Enhanced review,1395,168
+KYC-00939,Small business,Digital,SME desk,Standard review,192,96
+KYC-00940,Small business,Branch,SME desk,Standard review,118,96
+KYC-00941,Individual,Digital,Retail desk,Enhanced review,1703,168
+KYC-00942,Small business,Branch,SME desk,Standard review,722,96
+KYC-00943,Small business,Digital,SME desk,Standard review,969,96
+KYC-00944,Small business,Digital,SME desk,Standard review,323,96
+KYC-00945,Individual,Digital,Retail desk,Standard review,1206,96
+KYC-00946,Small business,Digital,SME desk,Standard review,552,96
+KYC-00947,Individual,Digital,Retail desk,Standard review,243,96
+KYC-00948,Small business,Relationship manager,SME desk,Standard review,1968,96
+KYC-00949,Corporate,Digital,Business desk,Standard review,1623,96
+KYC-00950,Individual,Digital,Retail desk,Enhanced review,216,168
+KYC-00951,Individual,Branch,Retail desk,Standard review,646,96
+KYC-00952,Individual,Relationship manager,Retail desk,Standard review,763,96
+KYC-00953,Corporate,Relationship manager,Business desk,Enhanced review,514,168
+KYC-00954,Corporate,Relationship manager,Business desk,Standard review,1532,96
+KYC-00955,Small business,Branch,SME desk,Enhanced review,1051,168
+KYC-00956,Individual,Branch,Retail desk,Standard review,1536,96
+KYC-00957,Individual,Relationship manager,Retail desk,Enhanced review,1482,168
+KYC-00958,Small business,Digital,SME desk,Standard review,2147,96
+KYC-00959,Individual,Branch,Retail desk,Standard review,773,96
+KYC-00960,Individual,Branch,Retail desk,Standard review,1232,96
+KYC-00961,Individual,Digital,Retail desk,Enhanced review,1889,168
+KYC-00962,Small business,Digital,SME desk,Enhanced review,969,168
+KYC-00963,Small business,Branch,SME desk,Standard review,556,96
+KYC-00964,Individual,Digital,Retail desk,Standard review,6,96
+KYC-00965,Individual,Branch,Retail desk,Standard review,973,96
+KYC-00966,Individual,Digital,Retail desk,Standard review,744,96
+KYC-00967,Individual,Digital,Retail desk,Standard review,673,96
+KYC-00968,Corporate,Relationship manager,Business desk,Standard review,1867,96
+KYC-00969,Individual,Digital,Retail desk,Standard review,1532,96
+KYC-00970,Individual,Relationship manager,Retail desk,Standard review,1048,96
+KYC-00971,Individual,Digital,Retail desk,Standard review,1771,96
+KYC-00972,Corporate,Relationship manager,Business desk,Standard review,427,96
+KYC-00973,Small business,Digital,SME desk,Standard review,514,96
+KYC-00974,Small business,Digital,SME desk,Standard review,1124,96
+KYC-00975,Individual,Digital,Retail desk,Standard review,1066,96
+KYC-00976,Corporate,Relationship manager,Business desk,Enhanced review,1269,168
+KYC-00977,Small business,Digital,SME desk,Enhanced review,343,168
+KYC-00978,Individual,Digital,Retail desk,Standard review,1596,96
+KYC-00979,Small business,Branch,SME desk,Standard review,1903,96
+KYC-00980,Corporate,Relationship manager,Business desk,Enhanced review,772,168
+KYC-00981,Individual,Branch,Retail desk,Standard review,1314,96
+KYC-00982,Small business,Relationship manager,SME desk,Standard review,934,96
+KYC-00983,Corporate,Relationship manager,Business desk,Enhanced review,1514,168
+KYC-00984,Small business,Relationship manager,SME desk,Standard review,1737,96
+KYC-00985,Small business,Branch,SME desk,Enhanced review,616,168
+KYC-00986,Individual,Digital,Retail desk,Standard review,55,96
+KYC-00987,Small business,Digital,SME desk,Enhanced review,918,168
+KYC-00988,Individual,Digital,Retail desk,Standard review,177,96
+KYC-00989,Corporate,Branch,Business desk,Enhanced review,1456,168
+KYC-00990,Small business,Relationship manager,SME desk,Standard review,1397,96
+KYC-00991,Small business,Branch,SME desk,Standard review,395,96
+KYC-00992,Small business,Branch,SME desk,Standard review,227,96
+KYC-00993,Small business,Relationship manager,SME desk,Enhanced review,2054,168
+KYC-00994,Individual,Digital,Retail desk,Standard review,622,96
+KYC-00995,Individual,Digital,Retail desk,Enhanced review,780,168
+KYC-00996,Small business,Digital,SME desk,Standard review,1999,96
+KYC-00997,Small business,Digital,SME desk,Enhanced review,1917,168
+KYC-00998,Individual,Branch,Retail desk,Standard review,1383,96
+KYC-00999,Individual,Digital,Retail desk,Standard review,1885,96
+KYC-01000,Individual,Digital,Retail desk,Enhanced review,1737,168
+KYC-01001,Corporate,Relationship manager,Business desk,Standard review,1490,96
+KYC-01002,Small business,Digital,SME desk,Standard review,646,96
+KYC-01003,Small business,Digital,SME desk,Enhanced review,2149,168
+KYC-01004,Individual,Branch,Retail desk,Standard review,1242,96
+KYC-01005,Small business,Relationship manager,SME desk,Enhanced review,890,168
+KYC-01006,Individual,Digital,Retail desk,Standard review,314,96
+KYC-01007,Small business,Digital,SME desk,Standard review,268,96
+KYC-01008,Small business,Branch,SME desk,Enhanced review,609,168
+KYC-01009,Corporate,Relationship manager,Business desk,Enhanced review,2100,168
+KYC-01010,Individual,Digital,Retail desk,Standard review,328,96
+KYC-01011,Small business,Digital,SME desk,Standard review,251,96
+KYC-01012,Small business,Digital,SME desk,Standard review,463,96
+KYC-01013,Individual,Relationship manager,Retail desk,Standard review,2034,96
+KYC-01014,Individual,Relationship manager,Retail desk,Enhanced review,1210,168
+KYC-01015,Small business,Digital,SME desk,Enhanced review,296,168
+KYC-01016,Individual,Digital,Retail desk,Standard review,912,96
+KYC-01017,Individual,Digital,Retail desk,Standard review,785,96
+KYC-01018,Individual,Digital,Retail desk,Standard review,1275,96
+KYC-01019,Individual,Digital,Retail desk,Standard review,207,96
+KYC-01020,Individual,Digital,Retail desk,Standard review,391,96
+KYC-01021,Small business,Digital,SME desk,Standard review,1105,96
+KYC-01022,Small business,Branch,SME desk,Standard review,1193,96
+KYC-01023,Individual,Digital,Retail desk,Standard review,1174,96
+KYC-01024,Individual,Branch,Retail desk,Standard review,1781,96
+KYC-01025,Small business,Relationship manager,SME desk,Standard review,1941,96
+KYC-01026,Corporate,Relationship manager,Business desk,Standard review,1889,96
+KYC-01027,Individual,Relationship manager,Retail desk,Standard review,1849,96
+KYC-01028,Small business,Relationship manager,SME desk,Enhanced review,1344,168
+KYC-01029,Individual,Relationship manager,Retail desk,Standard review,544,96
+KYC-01030,Small business,Relationship manager,SME desk,Standard review,904,96
+KYC-01031,Corporate,Relationship manager,Business desk,Standard review,681,96
+KYC-01032,Corporate,Branch,Business desk,Standard review,700,96
+KYC-01033,Small business,Relationship manager,SME desk,Standard review,1796,96
+KYC-01034,Corporate,Relationship manager,Business desk,Enhanced review,1924,168
+KYC-01035,Small business,Digital,SME desk,Standard review,297,96
+KYC-01036,Small business,Digital,SME desk,Standard review,794,96
+KYC-01037,Individual,Digital,Retail desk,Standard review,580,96
+KYC-01038,Individual,Digital,Retail desk,Enhanced review,710,168
+KYC-01039,Small business,Branch,SME desk,Enhanced review,1108,168
+KYC-01040,Individual,Digital,Retail desk,Standard review,735,96
+KYC-01041,Corporate,Relationship manager,Business desk,Standard review,2021,96
+KYC-01042,Individual,Relationship manager,Retail desk,Standard review,37,96
+KYC-01043,Individual,Digital,Retail desk,Standard review,2103,96
+KYC-01044,Corporate,Branch,Business desk,Enhanced review,1347,168
+KYC-01045,Individual,Digital,Retail desk,Standard review,696,96
+KYC-01046,Small business,Branch,SME desk,Standard review,1216,96
+KYC-01047,Individual,Digital,Retail desk,Standard review,832,96
+KYC-01048,Individual,Relationship manager,Retail desk,Standard review,1734,96
+KYC-01049,Individual,Digital,Retail desk,Standard review,1027,96
+KYC-01050,Individual,Branch,Retail desk,Enhanced review,87,168
+KYC-01051,Small business,Branch,SME desk,Enhanced review,621,168
+KYC-01052,Small business,Digital,SME desk,Standard review,2117,96
+KYC-01053,Individual,Branch,Retail desk,Standard review,802,96
+KYC-01054,Individual,Branch,Retail desk,Standard review,814,96
+KYC-01055,Individual,Digital,Retail desk,Enhanced review,1446,168
+KYC-01056,Small business,Relationship manager,SME desk,Standard review,16,96
+KYC-01057,Individual,Digital,Retail desk,Standard review,45,96
+KYC-01058,Individual,Relationship manager,Retail desk,Standard review,2034,96
+KYC-01059,Individual,Relationship manager,Retail desk,Standard review,1254,96
+KYC-01060,Individual,Branch,Retail desk,Standard review,408,96
+KYC-01061,Corporate,Digital,Business desk,Standard review,802,96
+KYC-01062,Small business,Digital,SME desk,Standard review,773,96
+KYC-01063,Individual,Digital,Retail desk,Standard review,522,96
+KYC-01064,Corporate,Relationship manager,Business desk,Enhanced review,1760,168
+KYC-01065,Small business,Digital,SME desk,Standard review,1290,96
+KYC-01066,Individual,Digital,Retail desk,Standard review,1033,96
+KYC-01067,Small business,Relationship manager,SME desk,Standard review,676,96
+KYC-01068,Individual,Branch,Retail desk,Standard review,900,96
+KYC-01069,Individual,Relationship manager,Retail desk,Standard review,835,96
+KYC-01070,Small business,Branch,SME desk,Enhanced review,1672,168
+KYC-01071,Individual,Digital,Retail desk,Standard review,1627,96
+KYC-01072,Corporate,Relationship manager,Business desk,Enhanced review,1248,168
+KYC-01073,Individual,Relationship manager,Retail desk,Standard review,238,96
+KYC-01074,Small business,Relationship manager,SME desk,Standard review,1121,96
+KYC-01075,Small business,Digital,SME desk,Enhanced review,1297,168
+KYC-01076,Small business,Branch,SME desk,Standard review,1390,96
+KYC-01077,Individual,Digital,Retail desk,Standard review,1953,96
+KYC-01078,Individual,Branch,Retail desk,Standard review,1504,96
+KYC-01079,Individual,Branch,Retail desk,Standard review,731,96
+KYC-01080,Individual,Branch,Retail desk,Standard review,2028,96
+KYC-01081,Individual,Digital,Retail desk,Standard review,1760,96
+KYC-01082,Corporate,Relationship manager,Business desk,Enhanced review,1708,168
+KYC-01083,Individual,Digital,Retail desk,Enhanced review,311,168
+KYC-01084,Corporate,Relationship manager,Business desk,Standard review,813,96
+KYC-01085,Individual,Digital,Retail desk,Standard review,2013,96
+KYC-01086,Small business,Branch,SME desk,Enhanced review,1993,168
+KYC-01087,Small business,Digital,SME desk,Standard review,857,96
+KYC-01088,Individual,Relationship manager,Retail desk,Standard review,1948,96
+KYC-01089,Small business,Branch,SME desk,Standard review,184,96
+KYC-01090,Corporate,Digital,Business desk,Standard review,2056,96
+KYC-01091,Small business,Digital,SME desk,Standard review,1148,96
+KYC-01092,Small business,Branch,SME desk,Enhanced review,2142,168
+KYC-01093,Individual,Relationship manager,Retail desk,Standard review,490,96
+KYC-01094,Individual,Branch,Retail desk,Standard review,1320,96
+KYC-01095,Individual,Branch,Retail desk,Standard review,36,96
+KYC-01096,Individual,Digital,Retail desk,Enhanced review,822,168
+KYC-01097,Small business,Digital,SME desk,Standard review,193,96
+KYC-01098,Individual,Digital,Retail desk,Standard review,31,96
+KYC-01099,Individual,Branch,Retail desk,Standard review,1986,96
+KYC-01100,Individual,Branch,Retail desk,Standard review,1179,96
+KYC-01101,Individual,Digital,Retail desk,Enhanced review,2120,168
+KYC-01102,Corporate,Relationship manager,Business desk,Enhanced review,490,168
+KYC-01103,Small business,Branch,SME desk,Standard review,1225,96
+KYC-01104,Small business,Branch,SME desk,Standard review,512,96
+KYC-01105,Small business,Digital,SME desk,Enhanced review,782,168
+KYC-01106,Individual,Relationship manager,Retail desk,Standard review,616,96
+KYC-01107,Corporate,Relationship manager,Business desk,Standard review,578,96
+KYC-01108,Individual,Digital,Retail desk,Standard review,772,96
+KYC-01109,Individual,Branch,Retail desk,Standard review,1164,96
+KYC-01110,Small business,Relationship manager,SME desk,Enhanced review,926,168
+KYC-01111,Small business,Branch,SME desk,Standard review,1658,96
+KYC-01112,Corporate,Branch,Business desk,Enhanced review,1627,168
+KYC-01113,Small business,Branch,SME desk,Standard review,2111,96
+KYC-01114,Small business,Digital,SME desk,Standard review,984,96
+KYC-01115,Individual,Digital,Retail desk,Standard review,444,96
+KYC-01116,Individual,Digital,Retail desk,Standard review,1601,96
+KYC-01117,Corporate,Relationship manager,Business desk,Enhanced review,522,168
+KYC-01118,Individual,Branch,Retail desk,Standard review,1300,96
+KYC-01119,Individual,Branch,Retail desk,Standard review,2138,96
+KYC-01120,Individual,Digital,Retail desk,Standard review,444,96
+KYC-01121,Individual,Branch,Retail desk,Standard review,1116,96
+KYC-01122,Small business,Relationship manager,SME desk,Enhanced review,883,168
+KYC-01123,Small business,Digital,SME desk,Standard review,1780,96
+KYC-01124,Corporate,Relationship manager,Business desk,Standard review,2155,96
+KYC-01125,Corporate,Relationship manager,Business desk,Standard review,876,96
+KYC-01126,Small business,Digital,SME desk,Standard review,1004,96
+KYC-01127,Individual,Relationship manager,Retail desk,Enhanced review,1905,168
+KYC-01128,Individual,Branch,Retail desk,Standard review,1743,96
+KYC-01129,Individual,Digital,Retail desk,Standard review,1509,96
+KYC-01130,Small business,Branch,SME desk,Standard review,1329,96
+KYC-01131,Small business,Branch,SME desk,Standard review,4,96
+KYC-01132,Small business,Digital,SME desk,Standard review,1003,96
+KYC-01133,Individual,Digital,Retail desk,Standard review,2053,96
+KYC-01134,Individual,Branch,Retail desk,Standard review,1431,96
+KYC-01135,Individual,Digital,Retail desk,Standard review,445,96
+KYC-01136,Small business,Digital,SME desk,Enhanced review,2093,168
+KYC-01137,Small business,Digital,SME desk,Standard review,688,96
+KYC-01138,Individual,Digital,Retail desk,Standard review,2035,96
+KYC-01139,Small business,Branch,SME desk,Enhanced review,1652,168
+KYC-01140,Small business,Digital,SME desk,Enhanced review,353,168
+KYC-01141,Small business,Branch,SME desk,Standard review,264,96
+KYC-01142,Small business,Relationship manager,SME desk,Standard review,2148,96
+KYC-01143,Individual,Digital,Retail desk,Standard review,1854,96
+KYC-01144,Individual,Branch,Retail desk,Standard review,726,96
+KYC-01145,Small business,Relationship manager,SME desk,Standard review,1557,96
+KYC-01146,Individual,Digital,Retail desk,Standard review,2020,96
+KYC-01147,Individual,Digital,Retail desk,Standard review,694,96
+KYC-01148,Small business,Relationship manager,SME desk,Standard review,1326,96
+KYC-01149,Small business,Digital,SME desk,Standard review,1778,96
+KYC-01150,Small business,Digital,SME desk,Enhanced review,832,168
+KYC-01151,Individual,Branch,Retail desk,Standard review,2013,96
+KYC-01152,Individual,Digital,Retail desk,Standard review,457,96
+KYC-01153,Individual,Relationship manager,Retail desk,Standard review,1809,96
+KYC-01154,Individual,Relationship manager,Retail desk,Standard review,2059,96
+KYC-01155,Individual,Digital,Retail desk,Standard review,103,96
+KYC-01156,Individual,Branch,Retail desk,Standard review,455,96
+KYC-01157,Individual,Digital,Retail desk,Standard review,721,96
+KYC-01158,Small business,Relationship manager,SME desk,Standard review,1660,96
+KYC-01159,Small business,Digital,SME desk,Standard review,524,96
+KYC-01160,Corporate,Relationship manager,Business desk,Standard review,219,96
+KYC-01161,Individual,Digital,Retail desk,Standard review,1370,96
+KYC-01162,Small business,Branch,SME desk,Enhanced review,1655,168
+KYC-01163,Individual,Branch,Retail desk,Standard review,1540,96
+KYC-01164,Small business,Branch,SME desk,Enhanced review,1862,168
+KYC-01165,Individual,Branch,Retail desk,Standard review,1792,96
+KYC-01166,Small business,Relationship manager,SME desk,Enhanced review,898,168
+KYC-01167,Individual,Digital,Retail desk,Standard review,141,96
+KYC-01168,Individual,Relationship manager,Retail desk,Standard review,738,96
+KYC-01169,Small business,Relationship manager,SME desk,Standard review,85,96
+KYC-01170,Small business,Digital,SME desk,Standard review,831,96
+KYC-01171,Corporate,Branch,Business desk,Enhanced review,620,168
+KYC-01172,Corporate,Relationship manager,Business desk,Enhanced review,215,168
+KYC-01173,Individual,Relationship manager,Retail desk,Standard review,1184,96
+KYC-01174,Individual,Branch,Retail desk,Standard review,686,96
+KYC-01175,Small business,Digital,SME desk,Standard review,1211,96
+KYC-01176,Individual,Digital,Retail desk,Standard review,742,96
+KYC-01177,Small business,Digital,SME desk,Standard review,1485,96
+KYC-01178,Small business,Digital,SME desk,Enhanced review,1169,168
+KYC-01179,Individual,Digital,Retail desk,Standard review,2136,96
+KYC-01180,Individual,Relationship manager,Retail desk,Enhanced review,28,168
+KYC-01181,Individual,Digital,Retail desk,Standard review,1445,96
+KYC-01182,Small business,Digital,SME desk,Enhanced review,1002,168
+KYC-01183,Individual,Digital,Retail desk,Standard review,1597,96
+KYC-01184,Small business,Digital,SME desk,Enhanced review,195,168
+KYC-01185,Small business,Relationship manager,SME desk,Standard review,756,96
+KYC-01186,Individual,Relationship manager,Retail desk,Standard review,1727,96
+KYC-01187,Small business,Digital,SME desk,Standard review,459,96
+KYC-01188,Small business,Digital,SME desk,Enhanced review,1610,168
+KYC-01189,Individual,Digital,Retail desk,Standard review,547,96
+KYC-01190,Individual,Digital,Retail desk,Standard review,974,96
+KYC-01191,Individual,Relationship manager,Retail desk,Standard review,149,96
+KYC-01192,Individual,Branch,Retail desk,Standard review,887,96
+KYC-01193,Individual,Digital,Retail desk,Standard review,1888,96
+KYC-01194,Small business,Relationship manager,SME desk,Standard review,987,96
+KYC-01195,Individual,Digital,Retail desk,Standard review,1329,96
+KYC-01196,Individual,Relationship manager,Retail desk,Standard review,1199,96
+KYC-01197,Individual,Branch,Retail desk,Standard review,894,96
+KYC-01198,Individual,Digital,Retail desk,Standard review,1695,96
+KYC-01199,Individual,Branch,Retail desk,Standard review,1397,96
+KYC-01200,Individual,Branch,Retail desk,Standard review,564,96
+KYC-01201,Small business,Branch,SME desk,Standard review,2151,96
+KYC-01202,Corporate,Relationship manager,Business desk,Enhanced review,631,168
+KYC-01203,Corporate,Relationship manager,Business desk,Standard review,711,96
+KYC-01204,Individual,Digital,Retail desk,Standard review,1508,96
+KYC-01205,Small business,Branch,SME desk,Enhanced review,1817,168
+KYC-01206,Small business,Branch,SME desk,Standard review,252,96
+KYC-01207,Small business,Digital,SME desk,Standard review,1012,96
+KYC-01208,Individual,Digital,Retail desk,Standard review,1542,96
+KYC-01209,Small business,Relationship manager,SME desk,Enhanced review,404,168
+KYC-01210,Individual,Branch,Retail desk,Standard review,795,96
+KYC-01211,Corporate,Relationship manager,Business desk,Standard review,1294,96
+KYC-01212,Small business,Digital,SME desk,Standard review,1869,96
+KYC-01213,Corporate,Relationship manager,Business desk,Standard review,1747,96
+KYC-01214,Individual,Digital,Retail desk,Standard review,1336,96
+KYC-01215,Individual,Digital,Retail desk,Standard review,122,96
+KYC-01216,Corporate,Relationship manager,Business desk,Standard review,780,96
+KYC-01217,Individual,Digital,Retail desk,Standard review,63,96
+KYC-01218,Individual,Relationship manager,Retail desk,Standard review,201,96
+KYC-01219,Small business,Branch,SME desk,Standard review,1915,96
+KYC-01220,Individual,Branch,Retail desk,Standard review,902,96
+KYC-01221,Individual,Digital,Retail desk,Standard review,1166,96
+KYC-01222,Individual,Digital,Retail desk,Standard review,1663,96
+KYC-01223,Corporate,Relationship manager,Business desk,Standard review,829,96
+KYC-01224,Individual,Branch,Retail desk,Standard review,639,96
+KYC-01225,Corporate,Relationship manager,Business desk,Enhanced review,2072,168
+KYC-01226,Small business,Branch,SME desk,Standard review,401,96
+KYC-01227,Individual,Branch,Retail desk,Standard review,1521,96
+KYC-01228,Individual,Branch,Retail desk,Standard review,1525,96
+KYC-01229,Small business,Digital,SME desk,Standard review,1882,96
+KYC-01230,Individual,Digital,Retail desk,Standard review,2016,96
+KYC-01231,Corporate,Branch,Business desk,Standard review,1407,96
+KYC-01232,Individual,Digital,Retail desk,Standard review,1659,96
+KYC-01233,Individual,Digital,Retail desk,Standard review,1332,96
+KYC-01234,Small business,Digital,SME desk,Enhanced review,420,168
+KYC-01235,Individual,Relationship manager,Retail desk,Standard review,569,96
+KYC-01236,Corporate,Relationship manager,Business desk,Enhanced review,2109,168
+KYC-01237,Small business,Branch,SME desk,Standard review,235,96
+KYC-01238,Small business,Branch,SME desk,Standard review,1706,96
+KYC-01239,Corporate,Digital,Business desk,Standard review,1510,96
+KYC-01240,Individual,Branch,Retail desk,Standard review,666,96
+KYC-01241,Individual,Branch,Retail desk,Standard review,1573,96
+KYC-01242,Corporate,Relationship manager,Business desk,Enhanced review,1448,168
+KYC-01243,Individual,Digital,Retail desk,Enhanced review,1173,168
+KYC-01244,Individual,Branch,Retail desk,Standard review,1875,96
+KYC-01245,Individual,Branch,Retail desk,Standard review,323,96
+KYC-01246,Small business,Digital,SME desk,Enhanced review,1718,168
+KYC-01247,Corporate,Digital,Business desk,Enhanced review,1719,168
+KYC-01248,Individual,Digital,Retail desk,Standard review,358,96
+KYC-01249,Individual,Branch,Retail desk,Standard review,971,96
+KYC-01250,Small business,Branch,SME desk,Standard review,1345,96
+KYC-01251,Corporate,Relationship manager,Business desk,Enhanced review,1117,168
+KYC-01252,Individual,Relationship manager,Retail desk,Standard review,826,96
+KYC-01253,Individual,Digital,Retail desk,Standard review,1789,96
+KYC-01254,Corporate,Relationship manager,Business desk,Enhanced review,917,168
+KYC-01255,Corporate,Relationship manager,Business desk,Enhanced review,170,168
+KYC-01256,Small business,Relationship manager,SME desk,Standard review,1042,96
+KYC-01257,Individual,Digital,Retail desk,Standard review,1309,96
+KYC-01258,Individual,Digital,Retail desk,Standard review,372,96
+KYC-01259,Individual,Digital,Retail desk,Standard review,1534,96
+KYC-01260,Individual,Branch,Retail desk,Standard review,231,96
+KYC-01261,Individual,Branch,Retail desk,Standard review,559,96
+KYC-01262,Individual,Branch,Retail desk,Standard review,328,96
+KYC-01263,Small business,Relationship manager,SME desk,Enhanced review,1039,168
+KYC-01264,Small business,Digital,SME desk,Enhanced review,187,168
+KYC-01265,Small business,Relationship manager,SME desk,Standard review,735,96
+KYC-01266,Corporate,Relationship manager,Business desk,Enhanced review,1226,168
+KYC-01267,Small business,Digital,SME desk,Standard review,2020,96
+KYC-01268,Small business,Branch,SME desk,Enhanced review,1961,168
+KYC-01269,Individual,Branch,Retail desk,Standard review,384,96
+KYC-01270,Small business,Digital,SME desk,Standard review,1907,96
+KYC-01271,Individual,Digital,Retail desk,Standard review,1814,96
+KYC-01272,Individual,Branch,Retail desk,Standard review,1707,96
+KYC-01273,Individual,Digital,Retail desk,Enhanced review,820,168
+KYC-01274,Small business,Digital,SME desk,Standard review,1791,96
+KYC-01275,Small business,Digital,SME desk,Standard review,554,96
+KYC-01276,Corporate,Digital,Business desk,Standard review,1323,96
+KYC-01277,Small business,Digital,SME desk,Standard review,1479,96
+KYC-01278,Individual,Branch,Retail desk,Standard review,326,96
+KYC-01279,Individual,Digital,Retail desk,Standard review,346,96
+KYC-01280,Individual,Digital,Retail desk,Standard review,517,96
+KYC-01281,Small business,Digital,SME desk,Enhanced review,664,168
+KYC-01282,Corporate,Relationship manager,Business desk,Standard review,938,96
+KYC-01283,Corporate,Relationship manager,Business desk,Standard review,1613,96
+KYC-01284,Small business,Branch,SME desk,Enhanced review,911,168
+KYC-01285,Individual,Relationship manager,Retail desk,Standard review,223,96
+KYC-01286,Small business,Digital,SME desk,Standard review,95,96
+KYC-01287,Small business,Digital,SME desk,Standard review,1122,96
+KYC-01288,Small business,Digital,SME desk,Standard review,2057,96
+KYC-01289,Small business,Digital,SME desk,Enhanced review,347,168
+KYC-01290,Individual,Digital,Retail desk,Standard review,104,96
+KYC-01291,Individual,Digital,Retail desk,Enhanced review,984,168
+KYC-01292,Small business,Relationship manager,SME desk,Standard review,692,96
+KYC-01293,Individual,Branch,Retail desk,Standard review,1986,96
+KYC-01294,Corporate,Relationship manager,Business desk,Standard review,849,96
+KYC-01295,Small business,Relationship manager,SME desk,Standard review,1296,96
+KYC-01296,Small business,Digital,SME desk,Standard review,1508,96
+KYC-01297,Individual,Relationship manager,Retail desk,Standard review,781,96
+KYC-01298,Individual,Branch,Retail desk,Enhanced review,2025,168
+KYC-01299,Corporate,Digital,Business desk,Standard review,180,96
+KYC-01300,Individual,Relationship manager,Retail desk,Standard review,2136,96
+KYC-01301,Individual,Digital,Retail desk,Standard review,339,96
+KYC-01302,Small business,Branch,SME desk,Standard review,522,96
+KYC-01303,Small business,Digital,SME desk,Enhanced review,1328,168
+KYC-01304,Small business,Branch,SME desk,Enhanced review,811,168
+KYC-01305,Individual,Relationship manager,Retail desk,Standard review,787,96
+KYC-01306,Small business,Branch,SME desk,Standard review,2133,96
+KYC-01307,Corporate,Relationship manager,Business desk,Standard review,37,96
+KYC-01308,Corporate,Relationship manager,Business desk,Standard review,1191,96
+KYC-01309,Individual,Branch,Retail desk,Standard review,338,96
+KYC-01310,Individual,Digital,Retail desk,Standard review,1044,96
+KYC-01311,Small business,Branch,SME desk,Standard review,380,96
+KYC-01312,Individual,Digital,Retail desk,Standard review,2030,96
+KYC-01313,Corporate,Relationship manager,Business desk,Enhanced review,1305,168
+KYC-01314,Individual,Digital,Retail desk,Standard review,1768,96
+KYC-01315,Small business,Digital,SME desk,Standard review,2114,96
+KYC-01316,Small business,Digital,SME desk,Enhanced review,1853,168
+KYC-01317,Individual,Digital,Retail desk,Standard review,1024,96
+KYC-01318,Individual,Branch,Retail desk,Standard review,1876,96
+KYC-01319,Individual,Branch,Retail desk,Standard review,791,96
+KYC-01320,Corporate,Branch,Business desk,Enhanced review,648,168
+KYC-01321,Individual,Branch,Retail desk,Standard review,1399,96
+KYC-01322,Small business,Digital,SME desk,Standard review,2070,96
+KYC-01323,Small business,Digital,SME desk,Standard review,1565,96
+KYC-01324,Individual,Relationship manager,Retail desk,Standard review,1599,96
+KYC-01325,Small business,Relationship manager,SME desk,Standard review,682,96
+KYC-01326,Small business,Digital,SME desk,Enhanced review,1920,168
+KYC-01327,Small business,Digital,SME desk,Standard review,467,96
+KYC-01328,Small business,Branch,SME desk,Enhanced review,809,168
+KYC-01329,Individual,Digital,Retail desk,Standard review,1661,96
+KYC-01330,Small business,Digital,SME desk,Standard review,1627,96
+KYC-01331,Individual,Branch,Retail desk,Enhanced review,141,168
+KYC-01332,Individual,Branch,Retail desk,Standard review,553,96
+KYC-01333,Individual,Relationship manager,Retail desk,Standard review,1579,96
+KYC-01334,Corporate,Relationship manager,Business desk,Standard review,451,96
+KYC-01335,Individual,Relationship manager,Retail desk,Standard review,1560,96
+KYC-01336,Small business,Relationship manager,SME desk,Standard review,1987,96
+KYC-01337,Individual,Digital,Retail desk,Standard review,668,96
+KYC-01338,Small business,Digital,SME desk,Standard review,1265,96
+KYC-01339,Individual,Relationship manager,Retail desk,Standard review,1895,96
+KYC-01340,Individual,Digital,Retail desk,Standard review,446,96
+KYC-01341,Individual,Digital,Retail desk,Enhanced review,1867,168
+KYC-01342,Small business,Digital,SME desk,Enhanced review,1812,168
+KYC-01343,Individual,Digital,Retail desk,Standard review,452,96
+KYC-01344,Individual,Branch,Retail desk,Standard review,1808,96
+KYC-01345,Individual,Digital,Retail desk,Standard review,263,96
+KYC-01346,Small business,Digital,SME desk,Standard review,1771,96
+KYC-01347,Small business,Digital,SME desk,Standard review,1938,96
+KYC-01348,Small business,Branch,SME desk,Enhanced review,1095,168
+KYC-01349,Individual,Relationship manager,Retail desk,Standard review,1118,96
+KYC-01350,Small business,Digital,SME desk,Standard review,461,96
+KYC-01351,Individual,Branch,Retail desk,Standard review,953,96
+KYC-01352,Small business,Branch,SME desk,Standard review,1777,96
+KYC-01353,Individual,Digital,Retail desk,Standard review,2084,96
+KYC-01354,Small business,Branch,SME desk,Enhanced review,1782,168
+KYC-01355,Individual,Digital,Retail desk,Enhanced review,295,168
+KYC-01356,Individual,Digital,Retail desk,Standard review,53,96
+KYC-01357,Corporate,Relationship manager,Business desk,Enhanced review,283,168
+KYC-01358,Small business,Digital,SME desk,Standard review,257,96
+KYC-01359,Individual,Digital,Retail desk,Enhanced review,711,168
+KYC-01360,Individual,Digital,Retail desk,Standard review,1713,96
+KYC-01361,Individual,Digital,Retail desk,Standard review,1710,96
+KYC-01362,Small business,Branch,SME desk,Standard review,1602,96
+KYC-01363,Individual,Digital,Retail desk,Standard review,532,96
+KYC-01364,Corporate,Relationship manager,Business desk,Enhanced review,41,168
+KYC-01365,Small business,Digital,SME desk,Standard review,1982,96
+KYC-01366,Small business,Digital,SME desk,Standard review,400,96
+KYC-01367,Small business,Relationship manager,SME desk,Standard review,1078,96
+KYC-01368,Individual,Branch,Retail desk,Standard review,95,96
+KYC-01369,Corporate,Branch,Business desk,Standard review,570,96
+KYC-01370,Corporate,Relationship manager,Business desk,Enhanced review,363,168
+KYC-01371,Small business,Digital,SME desk,Enhanced review,831,168
+KYC-01372,Individual,Relationship manager,Retail desk,Standard review,1581,96
+KYC-01373,Individual,Relationship manager,Retail desk,Standard review,1747,96
+KYC-01374,Small business,Branch,SME desk,Standard review,50,96
+KYC-01375,Corporate,Relationship manager,Business desk,Enhanced review,1332,168
+KYC-01376,Small business,Branch,SME desk,Standard review,1006,96
+KYC-01377,Individual,Digital,Retail desk,Standard review,169,96
+KYC-01378,Small business,Relationship manager,SME desk,Enhanced review,1884,168
+KYC-01379,Individual,Relationship manager,Retail desk,Standard review,1191,96
+KYC-01380,Small business,Branch,SME desk,Standard review,219,96
+KYC-01381,Corporate,Branch,Business desk,Standard review,120,96
+KYC-01382,Individual,Digital,Retail desk,Standard review,6,96
+KYC-01383,Individual,Relationship manager,Retail desk,Standard review,761,96
+KYC-01384,Corporate,Relationship manager,Business desk,Standard review,821,96
+KYC-01385,Individual,Digital,Retail desk,Standard review,270,96
+KYC-01386,Corporate,Relationship manager,Business desk,Standard review,1664,96
+KYC-01387,Individual,Digital,Retail desk,Standard review,126,96
+KYC-01388,Individual,Relationship manager,Retail desk,Standard review,505,96
+KYC-01389,Corporate,Relationship manager,Business desk,Enhanced review,134,168
+KYC-01390,Individual,Digital,Retail desk,Standard review,475,96
+KYC-01391,Small business,Digital,SME desk,Standard review,851,96
+KYC-01392,Small business,Digital,SME desk,Standard review,1285,96
+KYC-01393,Individual,Branch,Retail desk,Enhanced review,1984,168
+KYC-01394,Individual,Digital,Retail desk,Standard review,1974,96
+KYC-01395,Corporate,Relationship manager,Business desk,Standard review,503,96
+KYC-01396,Small business,Branch,SME desk,Standard review,1670,96
+KYC-01397,Small business,Digital,SME desk,Standard review,1473,96
+KYC-01398,Individual,Digital,Retail desk,Standard review,649,96
+KYC-01399,Small business,Relationship manager,SME desk,Standard review,109,96
+KYC-01400,Small business,Branch,SME desk,Enhanced review,459,168
+KYC-01401,Individual,Relationship manager,Retail desk,Standard review,224,96
+KYC-01402,Individual,Relationship manager,Retail desk,Standard review,1483,96
+KYC-01403,Corporate,Relationship manager,Business desk,Enhanced review,80,168
+KYC-01404,Small business,Digital,SME desk,Standard review,1540,96
+KYC-01405,Individual,Digital,Retail desk,Standard review,1628,96
+KYC-01406,Small business,Digital,SME desk,Standard review,711,96
+KYC-01407,Individual,Digital,Retail desk,Standard review,1362,96
+KYC-01408,Corporate,Relationship manager,Business desk,Standard review,1002,96
+KYC-01409,Individual,Relationship manager,Retail desk,Standard review,530,96
+KYC-01410,Corporate,Branch,Business desk,Standard review,424,96
+KYC-01411,Small business,Digital,SME desk,Standard review,177,96
+KYC-01412,Individual,Branch,Retail desk,Enhanced review,2106,168
+KYC-01413,Individual,Digital,Retail desk,Standard review,177,96
+KYC-01414,Small business,Relationship manager,SME desk,Standard review,1409,96
+KYC-01415,Corporate,Relationship manager,Business desk,Enhanced review,1115,168
+KYC-01416,Individual,Branch,Retail desk,Standard review,586,96
+KYC-01417,Individual,Digital,Retail desk,Standard review,445,96
+KYC-01418,Corporate,Relationship manager,Business desk,Enhanced review,690,168
+KYC-01419,Individual,Digital,Retail desk,Standard review,758,96
+KYC-01420,Corporate,Relationship manager,Business desk,Standard review,558,96
+KYC-01421,Individual,Digital,Retail desk,Standard review,1384,96
+KYC-01422,Small business,Relationship manager,SME desk,Enhanced review,688,168
+KYC-01423,Individual,Digital,Retail desk,Standard review,1558,96
+KYC-01424,Individual,Digital,Retail desk,Standard review,1734,96
+KYC-01425,Individual,Branch,Retail desk,Enhanced review,2065,168
+KYC-01426,Individual,Digital,Retail desk,Standard review,831,96
+KYC-01427,Individual,Relationship manager,Retail desk,Standard review,1624,96
+KYC-01428,Individual,Digital,Retail desk,Standard review,1785,96
+KYC-01429,Small business,Relationship manager,SME desk,Enhanced review,1060,168
+KYC-01430,Corporate,Relationship manager,Business desk,Standard review,43,96
+KYC-01431,Individual,Branch,Retail desk,Standard review,18,96
+KYC-01432,Small business,Digital,SME desk,Standard review,1968,96
+KYC-01433,Small business,Digital,SME desk,Enhanced review,249,168
+KYC-01434,Small business,Digital,SME desk,Enhanced review,1975,168
+KYC-01435,Small business,Digital,SME desk,Enhanced review,1735,168
+KYC-01436,Individual,Branch,Retail desk,Enhanced review,2063,168
+KYC-01437,Individual,Branch,Retail desk,Standard review,2048,96
+KYC-01438,Individual,Branch,Retail desk,Standard review,1476,96
+KYC-01439,Individual,Digital,Retail desk,Enhanced review,1075,168
+KYC-01440,Corporate,Relationship manager,Business desk,Standard review,287,96
+KYC-01441,Corporate,Relationship manager,Business desk,Enhanced review,2006,168
+KYC-01442,Small business,Relationship manager,SME desk,Standard review,878,96
+KYC-01443,Small business,Branch,SME desk,Standard review,1344,96
+KYC-01444,Corporate,Relationship manager,Business desk,Standard review,193,96
+KYC-01445,Corporate,Relationship manager,Business desk,Enhanced review,455,168
+KYC-01446,Corporate,Relationship manager,Business desk,Enhanced review,1843,168
+KYC-01447,Small business,Relationship manager,SME desk,Standard review,1148,96
+KYC-01448,Small business,Branch,SME desk,Standard review,942,96
+KYC-01449,Individual,Digital,Retail desk,Standard review,327,96
+KYC-01450,Individual,Digital,Retail desk,Standard review,1815,96
+KYC-01451,Individual,Branch,Retail desk,Standard review,978,96
+KYC-01452,Individual,Branch,Retail desk,Standard review,482,96
+KYC-01453,Corporate,Relationship manager,Business desk,Enhanced review,1580,168
+KYC-01454,Individual,Digital,Retail desk,Standard review,1105,96
+KYC-01455,Individual,Branch,Retail desk,Standard review,358,96
+KYC-01456,Individual,Branch,Retail desk,Standard review,1139,96
+KYC-01457,Individual,Digital,Retail desk,Enhanced review,1193,168
+KYC-01458,Individual,Digital,Retail desk,Standard review,1776,96
+KYC-01459,Small business,Digital,SME desk,Enhanced review,1041,168
+KYC-01460,Individual,Digital,Retail desk,Standard review,716,96
+KYC-01461,Small business,Relationship manager,SME desk,Standard review,1208,96
+KYC-01462,Corporate,Relationship manager,Business desk,Enhanced review,1693,168
+KYC-01463,Small business,Digital,SME desk,Enhanced review,1137,168
+KYC-01464,Individual,Digital,Retail desk,Standard review,683,96
+KYC-01465,Corporate,Branch,Business desk,Standard review,1809,96
+KYC-01466,Individual,Branch,Retail desk,Standard review,536,96
+KYC-01467,Individual,Relationship manager,Retail desk,Standard review,406,96
+KYC-01468,Small business,Digital,SME desk,Standard review,472,96
+KYC-01469,Small business,Digital,SME desk,Enhanced review,829,168
+KYC-01470,Small business,Digital,SME desk,Standard review,963,96
+KYC-01471,Individual,Branch,Retail desk,Standard review,409,96
+KYC-01472,Individual,Digital,Retail desk,Standard review,389,96
+KYC-01473,Small business,Digital,SME desk,Standard review,989,96
+KYC-01474,Corporate,Relationship manager,Business desk,Enhanced review,237,168
+KYC-01475,Individual,Digital,Retail desk,Enhanced review,731,168
+KYC-01476,Individual,Digital,Retail desk,Standard review,1628,96
+KYC-01477,Small business,Branch,SME desk,Enhanced review,2093,168
+KYC-01478,Individual,Relationship manager,Retail desk,Standard review,2069,96
+KYC-01479,Small business,Digital,SME desk,Standard review,17,96
+KYC-01480,Individual,Digital,Retail desk,Standard review,1732,96
+KYC-01481,Small business,Relationship manager,SME desk,Standard review,1116,96
+KYC-01482,Individual,Branch,Retail desk,Enhanced review,1212,168
+KYC-01483,Corporate,Relationship manager,Business desk,Enhanced review,1531,168
+KYC-01484,Individual,Branch,Retail desk,Standard review,2145,96
+KYC-01485,Individual,Relationship manager,Retail desk,Standard review,1858,96
+KYC-01486,Small business,Digital,SME desk,Standard review,1246,96
+KYC-01487,Individual,Digital,Retail desk,Enhanced review,2102,168
+KYC-01488,Individual,Digital,Retail desk,Standard review,764,96
+KYC-01489,Individual,Branch,Retail desk,Enhanced review,1851,168
+KYC-01490,Individual,Digital,Retail desk,Standard review,478,96
+KYC-01491,Individual,Digital,Retail desk,Standard review,2121,96
+KYC-01492,Individual,Digital,Retail desk,Standard review,1238,96
+KYC-01493,Small business,Digital,SME desk,Standard review,33,96
+KYC-01494,Small business,Digital,SME desk,Standard review,2119,96
+KYC-01495,Individual,Digital,Retail desk,Enhanced review,1185,168
+KYC-01496,Corporate,Relationship manager,Business desk,Standard review,1674,96
+KYC-01497,Small business,Branch,SME desk,Standard review,1725,96
+KYC-01498,Individual,Digital,Retail desk,Enhanced review,1745,168
+KYC-01499,Individual,Digital,Retail desk,Standard review,1388,96
+KYC-01500,Individual,Relationship manager,Retail desk,Standard review,1685,96
+KYC-01501,Individual,Relationship manager,Retail desk,Standard review,315,96
+KYC-01502,Individual,Relationship manager,Retail desk,Standard review,707,96
+KYC-01503,Small business,Digital,SME desk,Standard review,1069,96
+KYC-01504,Individual,Branch,Retail desk,Standard review,2123,96
+KYC-01505,Individual,Digital,Retail desk,Standard review,548,96
+KYC-01506,Individual,Digital,Retail desk,Standard review,1561,96
+KYC-01507,Individual,Digital,Retail desk,Enhanced review,1834,168
+KYC-01508,Individual,Branch,Retail desk,Enhanced review,1306,168
+KYC-01509,Individual,Digital,Retail desk,Standard review,2087,96
+KYC-01510,Small business,Digital,SME desk,Standard review,1670,96
+KYC-01511,Small business,Digital,SME desk,Standard review,909,96
+KYC-01512,Individual,Branch,Retail desk,Standard review,1703,96
+KYC-01513,Small business,Digital,SME desk,Enhanced review,1561,168
+KYC-01514,Individual,Digital,Retail desk,Standard review,1447,96
+KYC-01515,Individual,Branch,Retail desk,Standard review,196,96
+KYC-01516,Individual,Relationship manager,Retail desk,Standard review,2104,96
+KYC-01517,Small business,Digital,SME desk,Standard review,647,96
+KYC-01518,Individual,Digital,Retail desk,Standard review,845,96
+KYC-01519,Individual,Branch,Retail desk,Standard review,1023,96
+KYC-01520,Individual,Branch,Retail desk,Standard review,495,96
+KYC-01521,Small business,Branch,SME desk,Standard review,1372,96
+KYC-01522,Small business,Digital,SME desk,Standard review,1586,96
+KYC-01523,Small business,Digital,SME desk,Standard review,77,96
+KYC-01524,Small business,Digital,SME desk,Enhanced review,1528,168
+KYC-01525,Small business,Digital,SME desk,Enhanced review,1142,168
+KYC-01526,Small business,Branch,SME desk,Standard review,1454,96
+KYC-01527,Corporate,Relationship manager,Business desk,Standard review,123,96
+KYC-01528,Small business,Digital,SME desk,Standard review,873,96
+KYC-01529,Corporate,Relationship manager,Business desk,Enhanced review,2150,168
+KYC-01530,Individual,Branch,Retail desk,Enhanced review,2024,168
+KYC-01531,Individual,Digital,Retail desk,Standard review,885,96
+KYC-01532,Small business,Branch,SME desk,Standard review,648,96
+KYC-01533,Individual,Digital,Retail desk,Standard review,1106,96
+KYC-01534,Individual,Branch,Retail desk,Standard review,194,96
+KYC-01535,Individual,Branch,Retail desk,Standard review,2106,96
+KYC-01536,Individual,Branch,Retail desk,Enhanced review,3,168
+KYC-01537,Corporate,Relationship manager,Business desk,Standard review,1427,96
+KYC-01538,Individual,Digital,Retail desk,Standard review,521,96
+KYC-01539,Individual,Branch,Retail desk,Standard review,456,96
+KYC-01540,Small business,Branch,SME desk,Standard review,510,96
+KYC-01541,Small business,Branch,SME desk,Standard review,1033,96
+KYC-01542,Individual,Relationship manager,Retail desk,Standard review,1707,96
+KYC-01543,Individual,Relationship manager,Retail desk,Standard review,338,96
+KYC-01544,Individual,Relationship manager,Retail desk,Standard review,995,96
+KYC-01545,Individual,Branch,Retail desk,Enhanced review,298,168
+KYC-01546,Small business,Digital,SME desk,Enhanced review,973,168
+KYC-01547,Small business,Relationship manager,SME desk,Standard review,1177,96
+KYC-01548,Corporate,Relationship manager,Business desk,Enhanced review,1740,168
+KYC-01549,Individual,Branch,Retail desk,Standard review,1820,96
+KYC-01550,Small business,Digital,SME desk,Standard review,2148,96
+KYC-01551,Small business,Digital,SME desk,Standard review,821,96
+KYC-01552,Individual,Branch,Retail desk,Standard review,886,96
+KYC-01553,Individual,Branch,Retail desk,Standard review,468,96
+KYC-01554,Individual,Relationship manager,Retail desk,Standard review,1206,96
+KYC-01555,Small business,Digital,SME desk,Standard review,1288,96
+KYC-01556,Small business,Digital,SME desk,Standard review,1206,96
+KYC-01557,Small business,Digital,SME desk,Enhanced review,20,168
+KYC-01558,Small business,Digital,SME desk,Standard review,874,96
+KYC-01559,Individual,Digital,Retail desk,Standard review,172,96
+KYC-01560,Small business,Digital,SME desk,Standard review,1122,96
+KYC-01561,Corporate,Relationship manager,Business desk,Standard review,1932,96
+KYC-01562,Individual,Relationship manager,Retail desk,Standard review,1916,96
+KYC-01563,Individual,Digital,Retail desk,Standard review,1676,96
+KYC-01564,Individual,Digital,Retail desk,Standard review,556,96
+KYC-01565,Individual,Branch,Retail desk,Standard review,323,96
+KYC-01566,Small business,Digital,SME desk,Enhanced review,1895,168
+KYC-01567,Individual,Branch,Retail desk,Standard review,830,96
+KYC-01568,Small business,Digital,SME desk,Standard review,1380,96
+KYC-01569,Individual,Digital,Retail desk,Standard review,1587,96
+KYC-01570,Small business,Relationship manager,SME desk,Standard review,611,96
+KYC-01571,Individual,Digital,Retail desk,Standard review,1564,96
+KYC-01572,Small business,Relationship manager,SME desk,Enhanced review,481,168
+KYC-01573,Individual,Relationship manager,Retail desk,Standard review,329,96
+KYC-01574,Corporate,Relationship manager,Business desk,Enhanced review,1355,168
+KYC-01575,Individual,Branch,Retail desk,Standard review,1853,96
+KYC-01576,Small business,Relationship manager,SME desk,Standard review,1449,96
+KYC-01577,Corporate,Relationship manager,Business desk,Enhanced review,1498,168
+KYC-01578,Individual,Digital,Retail desk,Standard review,1513,96
+KYC-01579,Small business,Branch,SME desk,Standard review,1443,96
+KYC-01580,Individual,Digital,Retail desk,Standard review,1501,96
+KYC-01581,Individual,Digital,Retail desk,Enhanced review,803,168
+KYC-01582,Small business,Digital,SME desk,Standard review,888,96
+KYC-01583,Small business,Digital,SME desk,Standard review,605,96
+KYC-01584,Individual,Digital,Retail desk,Standard review,1287,96
+KYC-01585,Small business,Digital,SME desk,Standard review,987,96
+KYC-01586,Individual,Branch,Retail desk,Standard review,1297,96
+KYC-01587,Individual,Branch,Retail desk,Standard review,1657,96
+KYC-01588,Individual,Relationship manager,Retail desk,Standard review,389,96
+KYC-01589,Individual,Digital,Retail desk,Standard review,639,96
+KYC-01590,Small business,Digital,SME desk,Standard review,1275,96
+KYC-01591,Small business,Digital,SME desk,Standard review,1214,96
+KYC-01592,Individual,Digital,Retail desk,Standard review,758,96
+KYC-01593,Corporate,Relationship manager,Business desk,Standard review,576,96
+KYC-01594,Small business,Relationship manager,SME desk,Enhanced review,1914,168
+KYC-01595,Small business,Relationship manager,SME desk,Enhanced review,2152,168
+KYC-01596,Individual,Digital,Retail desk,Standard review,1552,96
+KYC-01597,Individual,Digital,Retail desk,Standard review,2154,96
+KYC-01598,Corporate,Digital,Business desk,Standard review,1522,96
+KYC-01599,Individual,Digital,Retail desk,Enhanced review,1422,168
+KYC-01600,Small business,Digital,SME desk,Standard review,2032,96
+KYC-01601,Individual,Digital,Retail desk,Standard review,1487,96
+KYC-01602,Individual,Branch,Retail desk,Enhanced review,149,168
+KYC-01603,Individual,Branch,Retail desk,Standard review,566,96
+KYC-01604,Corporate,Relationship manager,Business desk,Enhanced review,1706,168
+KYC-01605,Small business,Branch,SME desk,Standard review,1228,96
+KYC-01606,Individual,Digital,Retail desk,Standard review,765,96
+KYC-01607,Individual,Relationship manager,Retail desk,Standard review,2103,96
+KYC-01608,Individual,Relationship manager,Retail desk,Standard review,643,96
+KYC-01609,Individual,Branch,Retail desk,Standard review,1436,96
+KYC-01610,Individual,Relationship manager,Retail desk,Standard review,546,96
+KYC-01611,Individual,Digital,Retail desk,Standard review,1139,96
+KYC-01612,Small business,Digital,SME desk,Standard review,1363,96
+KYC-01613,Small business,Branch,SME desk,Standard review,1172,96
+KYC-01614,Small business,Branch,SME desk,Standard review,831,96
+KYC-01615,Corporate,Relationship manager,Business desk,Enhanced review,923,168
+KYC-01616,Individual,Digital,Retail desk,Standard review,1731,96
+KYC-01617,Individual,Branch,Retail desk,Enhanced review,349,168
+KYC-01618,Individual,Relationship manager,Retail desk,Standard review,412,96
+KYC-01619,Small business,Digital,SME desk,Standard review,237,96
+KYC-01620,Individual,Digital,Retail desk,Standard review,687,96
+KYC-01621,Corporate,Relationship manager,Business desk,Enhanced review,60,168
+KYC-01622,Small business,Branch,SME desk,Enhanced review,1180,168
+KYC-01623,Individual,Branch,Retail desk,Standard review,785,96
+KYC-01624,Small business,Digital,SME desk,Standard review,626,96
+KYC-01625,Individual,Digital,Retail desk,Standard review,1759,96
+KYC-01626,Corporate,Branch,Business desk,Enhanced review,565,168
+KYC-01627,Small business,Digital,SME desk,Standard review,1056,96
+KYC-01628,Individual,Digital,Retail desk,Standard review,299,96
+KYC-01629,Small business,Digital,SME desk,Standard review,277,96
+KYC-01630,Corporate,Relationship manager,Business desk,Enhanced review,1292,168
+KYC-01631,Individual,Relationship manager,Retail desk,Standard review,37,96
+KYC-01632,Individual,Branch,Retail desk,Standard review,1227,96
+KYC-01633,Individual,Relationship manager,Retail desk,Standard review,391,96
+KYC-01634,Small business,Digital,SME desk,Enhanced review,1004,168
+KYC-01635,Individual,Digital,Retail desk,Standard review,126,96
+KYC-01636,Small business,Digital,SME desk,Standard review,866,96
+KYC-01637,Individual,Digital,Retail desk,Standard review,1853,96
+KYC-01638,Individual,Relationship manager,Retail desk,Standard review,1551,96
+KYC-01639,Individual,Digital,Retail desk,Standard review,1737,96
+KYC-01640,Small business,Digital,SME desk,Enhanced review,995,168
+KYC-01641,Corporate,Relationship manager,Business desk,Standard review,1420,96
+KYC-01642,Small business,Branch,SME desk,Standard review,1386,96
+KYC-01643,Corporate,Relationship manager,Business desk,Standard review,2022,96
+KYC-01644,Individual,Digital,Retail desk,Standard review,1197,96
+KYC-01645,Individual,Digital,Retail desk,Standard review,1998,96
+KYC-01646,Individual,Digital,Retail desk,Standard review,1904,96
+KYC-01647,Individual,Relationship manager,Retail desk,Standard review,1591,96
+KYC-01648,Individual,Digital,Retail desk,Enhanced review,674,168
+KYC-01649,Individual,Digital,Retail desk,Standard review,722,96
+KYC-01650,Small business,Digital,SME desk,Standard review,275,96
+KYC-01651,Small business,Branch,SME desk,Standard review,299,96
+KYC-01652,Small business,Digital,SME desk,Standard review,947,96
+KYC-01653,Individual,Digital,Retail desk,Standard review,1134,96
+KYC-01654,Small business,Branch,SME desk,Standard review,497,96
+KYC-01655,Small business,Digital,SME desk,Standard review,530,96
+KYC-01656,Small business,Branch,SME desk,Enhanced review,1770,168
+KYC-01657,Small business,Relationship manager,SME desk,Standard review,645,96
+KYC-01658,Small business,Relationship manager,SME desk,Standard review,77,96
+KYC-01659,Individual,Digital,Retail desk,Standard review,213,96
+KYC-01660,Small business,Digital,SME desk,Standard review,544,96
