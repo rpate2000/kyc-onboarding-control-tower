@@ -1,0 +1,134 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>KYC Onboarding Control Tower</title>
+<style>
+:root{color-scheme:light;--ink:#20223d;--muted:#565a73;--line:#dedeea;--panel:#fff;--back:#f5f4fa;--blue:#4938c5;--blue-dark:#392ba4;--lav:#eeebff;--risk:#a62650;--risk-bg:#fcecf1;--soon:#805200;--soon-bg:#fff0cf;--good:#16624c;--good-bg:#e2f4ec;--shadow:0 2px 8px #26214a09;font:15px/1.45 system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--back)}
+*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.45}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #6552e5;outline-offset:3px}a{color:var(--blue-dark)}.shell{max-width:1300px;margin:auto;padding:0 28px}.top{background:#20203c;color:white;border-bottom:1px solid #ffffff26}.top .shell{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:14px}.brand{display:flex;align-items:center;gap:11px;font-weight:740}.mark{background:#9f8aff;color:#1d183b;border-radius:9px;display:grid;place-items:center;width:34px;height:34px;font-weight:900;letter-spacing:-.06em}.top nav{display:flex;gap:20px}.top a{color:#eeeaff;text-decoration:none;font-size:.88rem}.top a:hover{text-decoration:underline}.hero{background:radial-gradient(ellipse at 90% -15%,#5546ae 0,transparent 52%),linear-gradient(125deg,#20203c 40%,#32305d);color:#fff}.hero .shell{padding-top:38px;padding-bottom:42px}.eyebrow{color:#dfd7ff;font-weight:750;letter-spacing:.13em;text-transform:uppercase;font-size:.74rem}.hero h1{font-size:clamp(2rem,5vw,3.75rem);line-height:1.04;margin:.33em 0 .24em;letter-spacing:-.055em}.hero p{max-width:760px;color:#efeaff;margin:.6rem 0 1.2rem;font-size:1.03rem}.tag{border:1px solid #ffffff4f;color:#f5f1ff;padding:4px 10px;border-radius:99px;display:inline-block;font-size:.78rem;margin:0 .2rem .2rem 0}main{padding-bottom:45px}.box,.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow)}.filters{margin:18px 0;display:grid;grid-template-columns:1fr 1fr 1fr 1fr auto;align-items:end;gap:12px;padding:16px}.label{display:block;font-weight:700;font-size:.78rem;letter-spacing:.01em;margin-bottom:4px}select,input{color:var(--ink);background:white;border:1px solid #c5c5d6;border-radius:8px;min-height:40px;padding:7px 9px;width:100%}.btn{min-height:40px;border:1px solid #c9c6df;border-radius:8px;padding:7px 13px;background:#fff;color:var(--ink);font-weight:680}.btn:hover{background:var(--lav)}.primary{background:var(--blue);border-color:var(--blue);color:#fff}.primary:hover{background:var(--blue-dark)}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:15px 0 18px}.card{padding:16px 17px}.card small{color:var(--muted);font-weight:730}.card strong{display:block;font-size:2rem;letter-spacing:-.04em;margin:.05em 0;line-height:1.15;font-variant-numeric:tabular-nums}.card .red{color:var(--risk)}.card span{font-size:.79rem;color:var(--muted)}.grid{display:grid;grid-template-columns:1.17fr 1fr;gap:14px}.box.pad{padding:18px}.box h2,.box h3{margin:0 0 3px;letter-spacing:-.025em}.box p{margin:3px 0 12px;color:var(--muted)}.small{font-size:.8rem;color:var(--muted)}.stage-row{appearance:none;width:100%;border:none;background:white;padding:7px 4px;display:grid;grid-template-columns:minmax(105px,1.1fr) 2fr 26px;align-items:center;gap:9px;text-align:left;color:var(--ink);border-radius:7px}.stage-row:hover,.stage-row[aria-pressed=true]{background:var(--lav)}.stage-row b{text-align:right;font-variant-numeric:tabular-nums}.bar-back{height:13px;border-radius:5px;background:#f0eff7;display:block;overflow:hidden}.bar{border-radius:5px;background:#8170dc;height:100%;display:flex;overflow:hidden}.bar i{background:var(--risk);height:100%;display:block}.legend{display:flex;flex-wrap:wrap;gap:14px}.key{display:inline-block;width:10px;height:10px;margin-right:4px;border-radius:3px;background:#8170dc}.key.risk{background:var(--risk)}.insight{background:var(--lav);border-radius:10px;padding:11px 12px;font-size:.9rem}.insight b{color:var(--blue-dark)}.trend{width:100%;border-collapse:collapse;font-size:.84rem}.trend td,.trend th{padding:5px 6px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}.trend td:nth-child(n+2),.trend th:nth-child(n+2){text-align:right}.trend tr:last-child td{border:0}.scenario{margin-top:14px;display:grid;grid-template-columns:1.08fr 1fr;gap:20px;align-items:center}.scControls{display:flex;gap:12px;align-items:center}.scControls input{width:min(64%,280px);min-height:30px;accent-color:var(--blue);padding:0}.scControls output{font-weight:800;white-space:nowrap}.simfig{display:flex;gap:16px;align-items:center;padding:12px 16px;background:var(--lav);border-radius:10px}.simfig strong{font-variant-numeric:tabular-nums;font-size:2rem;line-height:1;color:var(--blue-dark);letter-spacing:-.04em;white-space:nowrap}.simfig p{margin:0!important;font-size:.86rem}.queue{margin-top:14px}.queue-header{display:flex;align-items:center;justify-content:space-between;gap:10px}.queue-controls{display:grid;grid-template-columns:1fr 1fr 1.25fr auto;gap:12px;align-items:end;margin:12px 0}.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}.ledger{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap}.ledger th{background:#f3f1fb;color:#3d3d5d;font-size:.78rem}.ledger th,.ledger td{padding:9px 10px;border-bottom:1px solid #e9e8f0}.ledger tr:last-child td{border-bottom:0}.ledger tbody tr:hover{background:#f8f6ff}.ledger td{font-size:.87rem}.casebtn{color:var(--blue-dark);font-weight:760;background:none;border:0;padding:1px 0;text-decoration:underline;text-underline-offset:3px}.pill{display:inline-block;background:#eeeff6;border-radius:99px;padding:3px 8px;color:#41435c;font-size:.77rem;font-weight:720}.pill.risk{background:var(--risk-bg);color:var(--risk)}.pill.soon{background:var(--soon-bg);color:var(--soon)}.pill.good{background:var(--good-bg);color:var(--good)}.pager{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px}.pager .btn{min-height:35px}.method{margin-top:14px}.method summary{font-weight:750;cursor:pointer}.method ul{margin-bottom:0;padding-left:22px}.foot{border-top:1px solid var(--line);margin-top:18px;padding-top:12px}.empty{padding:17px!important;text-align:center;color:var(--muted)}dialog{color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:22px;width:min(92vw,530px);box-shadow:0 22px 70px #21194155}dialog::backdrop{background:#1d173f99}dialog h2{margin:4px 0;letter-spacing:-.025em}dialog ul{padding:0;list-style:none}dialog li{padding:7px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}dialog li span{text-align:right}dialog form{display:flex;justify-content:flex-end}[hidden]{display:none!important}
+@media(max-width:950px){.queue-controls{grid-template-columns:1fr 1fr}.top .shell{padding-top:8px;padding-bottom:8px}.filters{grid-template-columns:1fr 1fr}.filters .btn{justify-self:start}}
+@media(max-width:675px){.shell{padding-left:13px;padding-right:13px}.top nav{display:none}.hero .shell{padding-top:26px;padding-bottom:26px}.cards{grid-template-columns:1fr 1fr;gap:8px}.card{padding:11px}.card strong{font-size:1.63rem}.grid,.scenario{grid-template-columns:1fr;gap:12px}.box.pad{padding:13px}.stage-row{font-size:.83rem}.queue-header{align-items:flex-start;flex-direction:column}.trend th,.trend td{padding:5px 3px}.pager{flex-wrap:wrap}.stage-row{grid-template-columns:107px 1fr 22px}.queue-controls{gap:8px}}
+</style></head><body>
+<header class="top"><div class="shell"><div class="brand"><span class="mark" aria-hidden="true">K</span> Onboarding Operations</div><nav aria-label="Dashboard sections"><a href="#overview">Overview</a><a href="#scenario">What-if replay</a><a href="#workbench">Case workbench</a></nav></div></header>
+<div class="hero"><div class="shell"><div class="eyebrow">Banking operations case study · 02</div><h1>KYC Onboarding<br>Control Tower</h1><p>See which cases need attention, where the queue is aging, and how much faster document collection would have changed prior SLA outcomes.</p><span class="tag" id="snapshot"></span> <span class="tag">100% synthetic · No customer information</span></div></div>
+<main class="shell" id="overview">
+<section class="box filters" aria-label="Portfolio scope">
+<div><label class="label" for="scope-team">Team</label><select id="scope-team"><option value="">All teams</option></select></div>
+<div><label class="label" for="scope-channel">Intake channel</label><select id="scope-channel"><option value="">All channels</option></select></div>
+<div><label class="label" for="scope-route">Review route</label><select id="scope-route"><option value="">All routes</option></select></div>
+<div><label class="label" for="scope-window">Intake window</label><select id="scope-window"><option value="90">Last 90 days</option><option value="30">Last 30 days</option><option value="14">Last 14 days</option></select></div>
+<button class="btn" id="reset">Reset scope</button></section>
+<div class="cards" id="cards" aria-label="KYC operating metrics"></div>
+<div class="grid">
+<section class="box pad"><h2>Where open cases sit</h2><p class="small">Select a stage to drill into its open queue.</p><div id="stage-bars"></div><p class="legend small"><span><i class="key"></i>Not overdue</span><span><i class="key risk"></i>Overdue</span></p><div class="insight" id="queue-insight"></div></section>
+<section class="box pad"><h2>SLA by intake week</h2><p class="small">Most recent complete intake weeks aged at least 7 days. Open cases already past SLA count as misses.</p><div id="trend"></div></section></div>
+<section id="scenario" class="box pad scenario"><div><h2>What-if replay</h2><p class="small">Replay resolved cases with less time spent waiting for documents. No change to review or screening time.</p><div class="scControls"><label for="speed" class="label">Time saved</label><input id="speed" type="range" min="0" max="48" step="6" value="24"><output id="speed-out" for="speed"></output></div></div><div class="simfig"><strong id="replay-total"></strong><p id="replay-text"></p></div></section>
+<section class="box pad queue" id="workbench"><div class="queue-header"><div><h2>Case workbench</h2><p class="small">Open cases default to earliest SLA deadline. Select a reference for the handoff details.</p></div><button class="btn primary" id="export">Download filtered CSV</button></div>
+<div class="queue-controls"><div><label class="label" for="queue-state">Queue view</label><select id="queue-state"><option value="open">All open</option><option value="Overdue">Overdue</option><option value="Due within 24h">Due within 24h</option><option value="closed">All resolved</option><option value="all">All cases</option></select></div>
+<div><label class="label" for="queue-stage">Current stage</label><select id="queue-stage"><option value="">All stages</option></select></div>
+<div><label class="label" for="queue-query">Case reference</label><input id="queue-query" type="search" placeholder="e.g. KYC-00021"></div><button class="btn" id="clear-queue">Clear queue filters</button></div>
+<div class="tablewrap" tabindex="0" aria-label="Scrollable case workbench"><table class="ledger"><thead><tr><th scope="col">Reference</th><th scope="col">Assigned team</th><th scope="col">Stage</th><th scope="col">SLA state</th><th scope="col">Elapsed</th><th scope="col">SLA buffer</th><th scope="col">Evidence / reason</th></tr></thead><tbody id="body"></tbody></table></div>
+<div class="pager"><small id="row-count" role="status"></small><div><button class="btn" id="prev">Previous</button> <button class="btn" id="next">Next</button></div></div></section>
+<details class="box pad method"><summary>Metric definitions, methodology and limitations</summary><ul><li>Snapshot is fixed; all durations use calendar hours. Standard review: 96 hours; enhanced review: 168 hours. Clock starts at intake and keeps running on document holds. Exactly on deadline is not late. An open case at its exact deadline has zero buffer and is due within 24 hours.</li><li>Resolved-on-time KPI uses all resolved cases in the selected scope, not open cases. Median turnaround covers resolved cases only. Weekly SLA instead uses only fully aged full intake weeks and counts unresolved overdue cases as misses.</li><li>What-if subtracts at most the slider value from each resolved case, capped by actual hours spent waiting for documents. Other timings are unchanged. This is an illustrative replay, not a forecast, causal estimate, or compliance recommendation.</li><li>All data and rules are simulated; no real screening results, customer data, or regulatory thresholds. No automated decision is made.</li></ul></details>
+<footer class="foot small">Portfolio project · Python / SQLite / JavaScript · No network requests or telemetry</footer></main>
+<dialog id="case-dialog" aria-labelledby="case-title"><div class="eyebrow" style="color:var(--blue-dark)">CASE DETAIL</div><h2 id="case-title"></h2><p id="case-note"></p><ul id="case-fields"></ul><form method="dialog"><button class="btn primary">Close</button></form></dialog>
+<script type="application/json" id="payload">__SNAPSHOT__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const P=JSON.parse($('payload').textContent);
+const rows=P.rows.map(r=>Object.fromEntries(P.cols.map((k,i)=>[k,r[i]])));
+const stages=['Received','Document review','Awaiting documents','Screening','Enhanced review','Decision review','Activated','Declined','Withdrawn'];
+const esc=v=>String(v??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const number=n=>n.toLocaleString('en-IN');
+const percent=(x,y)=>y?(100*x/y).toFixed(1)+'%':'—';
+const overdue=x=>x.state==='Overdue';
+const median=a=>{if(!a.length)return null;const b=a.slice().sort((x,y)=>x-y);return (b[Math.floor((b.length-1)/2)]+b[Math.ceil((b.length-1)/2)])/2;};
+function scoped(){return rows.filter(x=>x.received_hour>=P.cutoff-24*Number($('scope-window').value)&&[['team','scope-team'],['route','scope-route'],['channel','scope-channel']].every(([k,id])=>!$(id).value||$(id).value===x[k]));}
+function queue(a){const state=$('queue-state').value,stage=$('queue-stage').value,q=$('queue-query').value.trim().toLowerCase();return a.filter(x=>(state==='all'||state==='open'&&!x.closed||state==='closed'&&!!x.closed||x.state===state)&&(!stage||x.stage===stage)&&(!q||x.case.toLowerCase().includes(q))).sort((x,y)=>Number(!!x.closed)-Number(!!y.closed)||(x.closed?y.closed.localeCompare(x.closed):x.remaining-y.remaining)||x.case.localeCompare(y.case));}
+function replay(a,h){const late=a.filter(x=>x.state==='Closed late'), r=late.filter(x=>x.age-Math.min(x.wait,h)<=x.sla);return {late:late.length,recovered:r.length};}
+const nextStep={
+ 'Received':'Confirm case routing and intake completeness.',
+ 'Document review':'Check the evidence list and record the review result.',
+ 'Awaiting documents':'Follow up on outstanding evidence; record the request and owner.',
+ 'Screening':'Check queue ownership and record the screening handoff under local policy.',
+ 'Enhanced review':'Confirm the second-line owner and prioritise against the due time.',
+ 'Decision review':'Confirm the authorised reviewer and capture the decision evidence.',
+ 'Activated':'Resolved. Retain the case record under applicable retention rules.',
+ 'Declined':'Resolved. Review the decision record only if authorised.',
+ 'Withdrawn':'Resolved. Confirm the closure reason was documented.'
+};
+let page=0;const size=12;
+$('snapshot').textContent='Snapshot '+P.asOf;
+for(const [id,key] of [['scope-team','team'],['scope-route','route'],['scope-channel','channel']]) for(const s of [...new Set(rows.map(x=>x[key]))].sort())$(id).append(new Option(s,s));
+for(const s of stages)$('queue-stage').append(new Option(s,s));
+function overview(a){
+ const open=a.filter(x=>!x.closed), closed=a.filter(x=>x.closed), late=open.filter(overdue), due=open.filter(x=>x.state==='Due within 24h');
+ const med=median(closed.map(x=>x.age));
+ const cards=[
+  ['Open backlog',number(open.length),number(a.length)+' cases in current intake scope'],
+  ['Overdue open',number(late.length),number(due.length)+' more due within 24 hours'],
+  ['Resolved on time',percent(closed.filter(x=>x.state==='Closed on time').length,closed.length),number(closed.length)+' resolved cases'],
+  ['Median turnaround',med===null?'—':med+'h','Calendar hours for resolved cases']
+ ];
+ $('cards').innerHTML=cards.map(([t,v,d],i)=>'<article class="card"><small>'+esc(t)+'</small><strong class="'+(i===1&&late.length?'red':'')+'">'+esc(v)+'</strong><span>'+esc(d)+'</span></article>').join('');
+ const stageCounts=stages.slice(0,6).map(s=>{const q=open.filter(x=>x.stage===s);return {s,n:q.length,l:q.filter(overdue).length};});
+ const maximum=Math.max(1,...stageCounts.map(x=>x.n));
+ $('stage-bars').innerHTML=stageCounts.map(({s,n,l})=>'<button class="stage-row" type="button" data-stage="'+esc(s)+'" aria-pressed="'+($('queue-stage').value===s&&$('queue-state').value==='open')+'" aria-label="'+esc(s)+': '+n+' open, '+l+' overdue"><span>'+esc(s)+'</span><span class="bar-back"><span class="bar" style="width:'+100*n/maximum+'%"><i style="width:'+(n?100*l/n:0)+'%"></i></span></span><b>'+n+'</b></button>').join('');
+ const hot=stageCounts.slice().sort((x,y)=>y.l-x.l)[0];
+ $('queue-insight').innerHTML=late.length?'<b>Start here: '+esc(hot.s)+'</b> holds '+hot.l+' of '+late.length+' overdue cases in this scope.':open.length?'<b>No overdue cases.</b> Review the cases due within 24 hours next.':'<b>No open cases</b> in this scope.';
+ renderTrend(a); renderReplay(a);
+}
+function renderTrend(a){
+ const table=[];const first=P.cutoff-24*Number($('scope-window').value);
+ for(let i=0;i<Math.floor(P.cutoff/168);i++){
+    const start=i*168,end=start+168;
+    if(start<first||end+168>P.cutoff)continue;
+    const cases=a.filter(x=>x.received_hour>=start&&x.received_hour<end);
+    if(!cases.length)continue;
+    const on=cases.filter(x=>x.state==='Closed on time').length;
+    const day=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'UTC'}).format(Date.UTC(2026,8,2)+start*3600000);
+    table.push('<tr><td>'+esc(day)+'</td><td>'+number(cases.length)+'</td><td>'+percent(on,cases.length)+'</td><td>'+number(cases.length-on)+'</td></tr>');
+ }
+ $('trend').innerHTML=table.length?'<table class="trend" aria-label="Fully aged cohorts"><thead><tr><th scope="col">Week of</th><th scope="col">Cases</th><th scope="col">On time</th><th scope="col">Missed</th></tr></thead><tbody>'+table.slice(-6).join('')+'</tbody></table>':'<div class="insight">No complete, fully aged weeks match this scope. Try a longer intake window.</div>';
+}
+function renderReplay(a){
+ const h=Number($('speed').value); const {late,recovered}=replay(a,h);
+ $('speed-out').value=h+'h faster';
+ $('replay-total').textContent=number(recovered)+' / '+number(late);
+ $('replay-text').textContent=late?'Late resolved cases that would meet the SLA in this replay. Savings are capped at actual document wait.':'No late resolved cases in this scope.';
+}
+function tag(st){return /Overdue|Closed late/.test(st)?'risk':st==='Due within 24h'?'soon':/time|Within/.test(st)?'good':'';}
+function renderQueue(a){
+ const q=queue(a), last=Math.max(0,Math.ceil(q.length/size)-1);page=Math.min(last,Math.max(0,page));
+ $('body').innerHTML=q.slice(page*size,(page+1)*size).map(x=>'<tr><td><button class="casebtn" data-case="'+esc(x.case)+'">'+esc(x.case)+'</button></td><td>'+esc(x.team)+'</td><td>'+esc(x.stage)+'</td><td><span class="pill '+tag(x.state)+'">'+esc(x.state)+'</span></td><td>'+x.age+'h</td><td>'+(x.remaining<0?'−'+(-x.remaining):'+'+x.remaining)+'h</td><td>'+esc(x.reason||'—')+'</td></tr>').join('')||'<tr><td class="empty" colspan="7">No cases match these filters.</td></tr>';
+ $('row-count').textContent=q.length?number(page*size+1)+'–'+number(Math.min((page+1)*size,q.length))+' of '+number(q.length)+' cases':'0 cases';
+ $('prev').disabled=!page;$('next').disabled=page>=last;$('export').disabled=!q.length;
+}
+function csv(q){
+ const keys=['case','segment','team','channel','route','received','stage','stage_enter','state','age','stageAge','sla','remaining','reason','requests','wait','closed'];
+ const cell=v=>{let s=String(v??''); if(typeof v==='string'&&/^[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';};
+ return [keys.join(','),...q.map(x=>keys.map(k=>cell(x[k])).join(','))].join('\r\n')+'\r\n';
+}
+function exportCases(){
+ const q=queue(scoped());if(!q.length)return;
+ const url=URL.createObjectURL(new Blob([csv(q)],{type:'text/csv;charset=utf-8'}));
+ const a=document.createElement('a');a.href=url;a.download='kyc-filtered-cases.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+function showCase(c){
+ const x=rows.find(z=>z.case===c);if(!x)return;
+ $('case-title').textContent=x.case+' · '+x.stage;$('case-note').textContent=nextStep[x.stage];
+ $('case-fields').innerHTML=[['Assigned team',x.team],['Intake channel',x.channel],['Processing route',x.route],['Received',x.received],['Entered current stage',x.stage_enter],['Time in stage',x.closed?'Resolved':x.stageAge+'h'],['Elapsed / SLA',x.age+'h / '+x.sla+'h'],['SLA status',x.state],['Document requests / wait',x.requests+' / '+x.wait+'h'],['Evidence / reason',x.reason||'Not recorded'],['Resolved at',x.closed||'Still open']].map(([k,v])=>'<li><strong>'+esc(k)+'</strong><span>'+esc(v)+'</span></li>').join('');
+ $('case-dialog').showModal();
+}
+const recalc=()=>{const a=scoped();overview(a);renderQueue(a);};
+const clearQueue=()=>{$('queue-state').value='open';$('queue-stage').value='';$('queue-query').value='';page=0;};
+for(const id of ['scope-team','scope-route','scope-channel','scope-window'])$(id).addEventListener('change',()=>{page=0;recalc();});
+for(const id of ['queue-state','queue-stage'])$(id).addEventListener('change',()=>{page=0;recalc();});
+$('queue-query').addEventListener('input',()=>{page=0;renderQueue(scoped());});
+$('reset').addEventListener('click',()=>{for(const id of ['scope-team','scope-route','scope-channel'])$(id).value='';$('scope-window').value='90';clearQueue();recalc();});
+$('clear-queue').addEventListener('click',()=>{clearQueue();recalc();});
+$('speed').addEventListener('input',()=>renderReplay(scoped()));
+$('stage-bars').addEventListener('click',e=>{const b=e.target.closest('[data-stage]');if(!b)return;const target=b.dataset.stage, wasActive=$('queue-stage').value===target&&$('queue-state').value==='open';clearQueue();$('queue-stage').value=wasActive?'':target;recalc();if(!wasActive){$('workbench').scrollIntoView({block:'start'});$('queue-stage').focus({preventScroll:true});}});
+$('body').addEventListener('click',e=>{const n=e.target.closest('[data-case]');if(n)showCase(n.dataset.case);});
+$('prev').addEventListener('click',()=>{page--;renderQueue(scoped());});
+$('next').addEventListener('click',()=>{page++;renderQueue(scoped());});
+$('export').addEventListener('click',exportCases);
+recalc();
+</script></body></html>
